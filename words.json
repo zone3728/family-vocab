@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "books": [
+    {
+      "id": "demo",
+      "title": "예시 단어장 (실제 경선식 교재 아님)",
+      "days": [
+        {
+          "id": "01",
+          "title": "DAY 01",
+          "words": [
+            {
+              "id": "demo-01-achieve",
+              "en": "achieve",
+              "ko": "달성하다, 성취하다"
+            },
+            {
+              "id": "demo-01-improve",
+              "en": "improve",
+              "ko": "향상시키다, 개선하다"
+            },
+            {
+              "id": "demo-01-effort",
+              "en": "effort",
+              "ko": "노력"
+            },
+            {
+              "id": "demo-01-challenge",
+              "en": "challenge",
+              "ko": "도전"
+            },
+            {
+              "id": "demo-01-practice",
+              "en": "practice",
+              "ko": "연습하다, 연습"
+            }
+          ]
+        },
+        {
+          "id": "02",
+          "title": "DAY 02",
+          "words": [
+            {
+              "id": "demo-02-remember",
+              "en": "remember",
+              "ko": "기억하다"
+            },
+            {
+              "id": "demo-02-prepare",
+              "en": "prepare",
+              "ko": "준비하다"
+            },
+            {
+              "id": "demo-02-important",
+              "en": "important",
+              "ko": "중요한"
+            },
+            {
+              "id": "demo-02-decide",
+              "en": "decide",
+              "ko": "결정하다"
+            },
+            {
+              "id": "demo-02-healthy",
+              "en": "healthy",
+              "ko": "건강한"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
