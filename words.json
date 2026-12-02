@@ -1,6 +1,4420 @@
 {
-  "version": 1,
+  "version": 2,
   "books": [
+    {
+      "id": "elementary-34",
+      "title": "초등학생 기본 영단어 3·4학년",
+      "days": [
+        {
+          "id": "01",
+          "title": "DAY 01",
+          "words": [
+            {
+              "id": "elementary-34-001",
+              "en": "exchange",
+              "ko": "v.교환하다, 바꾸다"
+            },
+            {
+              "id": "elementary-34-002",
+              "en": "stair",
+              "ko": "n.계단"
+            },
+            {
+              "id": "elementary-34-003",
+              "en": "tour",
+              "ko": "n.여행; 여행하다"
+            },
+            {
+              "id": "elementary-34-004",
+              "en": "fix",
+              "ko": "v.1. 고정시키다 2.수리하다"
+            },
+            {
+              "id": "elementary-34-005",
+              "en": "pair",
+              "ko": "n.한 쌍"
+            },
+            {
+              "id": "elementary-34-006",
+              "en": "trip",
+              "ko": "n.(짧은) 여행"
+            },
+            {
+              "id": "elementary-34-007",
+              "en": "light",
+              "ko": "n.빛"
+            },
+            {
+              "id": "elementary-34-008",
+              "en": "borrow",
+              "ko": "v.빌리다"
+            },
+            {
+              "id": "elementary-34-009",
+              "en": "sweat",
+              "ko": "n.땀; 땀을 흘리다"
+            },
+            {
+              "id": "elementary-34-010",
+              "en": "smell",
+              "ko": "n.냄새; 냄새가 나다, 냄새를 맡다"
+            },
+            {
+              "id": "elementary-34-011",
+              "en": "cage",
+              "ko": "n.우리, 새장"
+            },
+            {
+              "id": "elementary-34-012",
+              "en": "August",
+              "ko": "n.8월"
+            },
+            {
+              "id": "elementary-34-013",
+              "en": "hobby",
+              "ko": "n.취미"
+            },
+            {
+              "id": "elementary-34-014",
+              "en": "museum",
+              "ko": "n.박물관"
+            },
+            {
+              "id": "elementary-34-015",
+              "en": "itch",
+              "ko": "n.가려움; 가렵다"
+            },
+            {
+              "id": "elementary-34-016",
+              "en": "catch",
+              "ko": "v.잡다"
+            },
+            {
+              "id": "elementary-34-017",
+              "en": "still",
+              "ko": "adv.아직, 여전히"
+            },
+            {
+              "id": "elementary-34-018",
+              "en": "whole",
+              "ko": "n.전부; 전부의"
+            },
+            {
+              "id": "elementary-34-019",
+              "en": "anytime",
+              "ko": "adv.언제든지, 언제나"
+            },
+            {
+              "id": "elementary-34-020",
+              "en": "cave",
+              "ko": "n.굴, 동굴"
+            },
+            {
+              "id": "elementary-34-021",
+              "en": "trousers",
+              "ko": "n.바지"
+            },
+            {
+              "id": "elementary-34-022",
+              "en": "wise",
+              "ko": "adj.현명한, 똑똑한"
+            },
+            {
+              "id": "elementary-34-023",
+              "en": "anyone",
+              "ko": "pron.어떤 사람, 어떤 사람도"
+            },
+            {
+              "id": "elementary-34-024",
+              "en": "wallet",
+              "ko": "n.지갑"
+            },
+            {
+              "id": "elementary-34-025",
+              "en": "grow",
+              "ko": "v.자라다"
+            },
+            {
+              "id": "elementary-34-026",
+              "en": "barber",
+              "ko": "n.이발사"
+            },
+            {
+              "id": "elementary-34-027",
+              "en": "own",
+              "ko": "adj.자기 자신의; 소유하다"
+            },
+            {
+              "id": "elementary-34-028",
+              "en": "fortune",
+              "ko": "n.행운, 운"
+            },
+            {
+              "id": "elementary-34-029",
+              "en": "follow",
+              "ko": "v.따라가다"
+            },
+            {
+              "id": "elementary-34-030",
+              "en": "departure",
+              "ko": "n.출발"
+            },
+            {
+              "id": "elementary-34-031",
+              "en": "draw",
+              "ko": "v.끌어당기다"
+            },
+            {
+              "id": "elementary-34-032",
+              "en": "carry",
+              "ko": "v.나르다, 운반하다"
+            },
+            {
+              "id": "elementary-34-033",
+              "en": "mate",
+              "ko": "n.친구, 동료"
+            },
+            {
+              "id": "elementary-34-034",
+              "en": "pond",
+              "ko": "n.연못"
+            },
+            {
+              "id": "elementary-34-035",
+              "en": "shuttle",
+              "ko": "adj.왕복의; 왕복운행"
+            },
+            {
+              "id": "elementary-34-036",
+              "en": "soldier",
+              "ko": "n.군인"
+            },
+            {
+              "id": "elementary-34-037",
+              "en": "July",
+              "ko": "n.7월"
+            },
+            {
+              "id": "elementary-34-038",
+              "en": "battle",
+              "ko": "n.전투, 싸움"
+            },
+            {
+              "id": "elementary-34-039",
+              "en": "beach",
+              "ko": "n.해변"
+            },
+            {
+              "id": "elementary-34-040",
+              "en": "spring",
+              "ko": "n.봄"
+            },
+            {
+              "id": "elementary-34-041",
+              "en": "hard",
+              "ko": "adv.열심히"
+            },
+            {
+              "id": "elementary-34-042",
+              "en": "break",
+              "ko": "v.깨뜨리다, 부서지다"
+            },
+            {
+              "id": "elementary-34-043",
+              "en": "taste",
+              "ko": "v.맛보다"
+            },
+            {
+              "id": "elementary-34-044",
+              "en": "amazing",
+              "ko": "adj.놀랄만한, 굉장한"
+            },
+            {
+              "id": "elementary-34-045",
+              "en": "filter",
+              "ko": "n.여과기; 거르다"
+            },
+            {
+              "id": "elementary-34-046",
+              "en": "April",
+              "ko": "n.4월"
+            },
+            {
+              "id": "elementary-34-047",
+              "en": "address",
+              "ko": "n.주소"
+            },
+            {
+              "id": "elementary-34-048",
+              "en": "ocean",
+              "ko": "n.바다"
+            },
+            {
+              "id": "elementary-34-049",
+              "en": "crab",
+              "ko": "n.게"
+            },
+            {
+              "id": "elementary-34-050",
+              "en": "shout",
+              "ko": "v.소리치다"
+            },
+            {
+              "id": "elementary-34-051",
+              "en": "breathe",
+              "ko": "v.호흡하다"
+            },
+            {
+              "id": "elementary-34-052",
+              "en": "god",
+              "ko": "n.신, 하느님"
+            },
+            {
+              "id": "elementary-34-053",
+              "en": "math",
+              "ko": "n.수학 (= mathematics)"
+            },
+            {
+              "id": "elementary-34-054",
+              "en": "February",
+              "ko": "n.2월"
+            },
+            {
+              "id": "elementary-34-055",
+              "en": "winter",
+              "ko": "n.겨울"
+            },
+            {
+              "id": "elementary-34-056",
+              "en": "bug",
+              "ko": "n.곤충, 벌레"
+            },
+            {
+              "id": "elementary-34-057",
+              "en": "thick",
+              "ko": "adj.두꺼운"
+            },
+            {
+              "id": "elementary-34-058",
+              "en": "clock",
+              "ko": "n.(벽걸이) 시계"
+            },
+            {
+              "id": "elementary-34-059",
+              "en": "charm",
+              "ko": "n.매력"
+            },
+            {
+              "id": "elementary-34-060",
+              "en": "create",
+              "ko": "v.창조하다, 만들어내다"
+            },
+            {
+              "id": "elementary-34-061",
+              "en": "along",
+              "ko": "adv.~을 따라"
+            },
+            {
+              "id": "elementary-34-062",
+              "en": "chick",
+              "ko": "n.병아리"
+            },
+            {
+              "id": "elementary-34-063",
+              "en": "often",
+              "ko": "adv.자주"
+            },
+            {
+              "id": "elementary-34-064",
+              "en": "emotion",
+              "ko": "n.감정"
+            },
+            {
+              "id": "elementary-34-065",
+              "en": "pick",
+              "ko": "v.골라잡다, 뜯다"
+            },
+            {
+              "id": "elementary-34-066",
+              "en": "basketball",
+              "ko": "n.농구"
+            },
+            {
+              "id": "elementary-34-067",
+              "en": "heaven",
+              "ko": "n.천국, 하늘"
+            },
+            {
+              "id": "elementary-34-068",
+              "en": "wall",
+              "ko": "n.벽, 담장"
+            },
+            {
+              "id": "elementary-34-069",
+              "en": "warn",
+              "ko": "v.경고하다"
+            },
+            {
+              "id": "elementary-34-070",
+              "en": "sometime",
+              "ko": "adv.언젠가"
+            },
+            {
+              "id": "elementary-34-071",
+              "en": "cabbage",
+              "ko": "n.양배추"
+            },
+            {
+              "id": "elementary-34-072",
+              "en": "guess",
+              "ko": "v.추측하다"
+            },
+            {
+              "id": "elementary-34-073",
+              "en": "homework",
+              "ko": "n.숙제"
+            }
+          ]
+        },
+        {
+          "id": "02",
+          "title": "DAY 02",
+          "words": [
+            {
+              "id": "elementary-34-074",
+              "en": "position",
+              "ko": "n.위치"
+            },
+            {
+              "id": "elementary-34-075",
+              "en": "leopard",
+              "ko": "n.표범"
+            },
+            {
+              "id": "elementary-34-076",
+              "en": "discuss",
+              "ko": "v.토론하다"
+            },
+            {
+              "id": "elementary-34-077",
+              "en": "action",
+              "ko": "n.1. 행동 2. 연기"
+            },
+            {
+              "id": "elementary-34-078",
+              "en": "shake",
+              "ko": "v.흔들다, 흔들리다"
+            },
+            {
+              "id": "elementary-34-079",
+              "en": "flight",
+              "ko": "n.비행, 항공편"
+            },
+            {
+              "id": "elementary-34-080",
+              "en": "anybody",
+              "ko": "pron.어떤 사람, 어떤 사람도"
+            },
+            {
+              "id": "elementary-34-081",
+              "en": "ghost",
+              "ko": "n.유령"
+            },
+            {
+              "id": "elementary-34-082",
+              "en": "flow",
+              "ko": "v.흐르다"
+            },
+            {
+              "id": "elementary-34-083",
+              "en": "weather",
+              "ko": "n.날씨, 기후"
+            },
+            {
+              "id": "elementary-34-084",
+              "en": "symbol",
+              "ko": "n.상징"
+            },
+            {
+              "id": "elementary-34-085",
+              "en": "engineer",
+              "ko": "n.기술자, 엔지니어"
+            },
+            {
+              "id": "elementary-34-086",
+              "en": "farm",
+              "ko": "n.농장"
+            },
+            {
+              "id": "elementary-34-087",
+              "en": "stick",
+              "ko": "v.1. 붙이다 2. 막대기"
+            },
+            {
+              "id": "elementary-34-088",
+              "en": "daily",
+              "ko": "adj.매일의; 매일"
+            },
+            {
+              "id": "elementary-34-089",
+              "en": "knock",
+              "ko": "v.치다, 두드리다; 노크"
+            },
+            {
+              "id": "elementary-34-090",
+              "en": "downstairs",
+              "ko": "n.아래층; 아래층에"
+            },
+            {
+              "id": "elementary-34-091",
+              "en": "goat",
+              "ko": "n.염소"
+            },
+            {
+              "id": "elementary-34-092",
+              "en": "damage",
+              "ko": "n.손상, 피해"
+            },
+            {
+              "id": "elementary-34-093",
+              "en": "cock",
+              "ko": "n.수탉"
+            },
+            {
+              "id": "elementary-34-094",
+              "en": "merry",
+              "ko": "adj.즐거운"
+            },
+            {
+              "id": "elementary-34-095",
+              "en": "arrive",
+              "ko": "v.도착하다"
+            },
+            {
+              "id": "elementary-34-096",
+              "en": "gull",
+              "ko": "n.갈매기"
+            },
+            {
+              "id": "elementary-34-097",
+              "en": "promise",
+              "ko": "n.약속; 약속하다"
+            },
+            {
+              "id": "elementary-34-098",
+              "en": "somewhere",
+              "ko": "adv.어딘가에"
+            },
+            {
+              "id": "elementary-34-099",
+              "en": "windmill",
+              "ko": "n.풍차"
+            },
+            {
+              "id": "elementary-34-100",
+              "en": "pumpkin",
+              "ko": "n.호박"
+            },
+            {
+              "id": "elementary-34-101",
+              "en": "laundry",
+              "ko": "n.세탁, 세탁물"
+            },
+            {
+              "id": "elementary-34-102",
+              "en": "golden",
+              "ko": "adj.금빛의, 황금 같은"
+            },
+            {
+              "id": "elementary-34-103",
+              "en": "kid",
+              "ko": "n.아이"
+            },
+            {
+              "id": "elementary-34-104",
+              "en": "pear",
+              "ko": "n.배"
+            },
+            {
+              "id": "elementary-34-105",
+              "en": "pocket",
+              "ko": "n.호주머니"
+            },
+            {
+              "id": "elementary-34-106",
+              "en": "guide",
+              "ko": "n.안내자; 안내하다"
+            },
+            {
+              "id": "elementary-34-107",
+              "en": "safe",
+              "ko": "adj.안전한"
+            },
+            {
+              "id": "elementary-34-108",
+              "en": "silence",
+              "ko": "n.침묵, 고요"
+            },
+            {
+              "id": "elementary-34-109",
+              "en": "strength",
+              "ko": "n.힘"
+            },
+            {
+              "id": "elementary-34-110",
+              "en": "mad",
+              "ko": "adj.1. 화가 난 2. 미친"
+            },
+            {
+              "id": "elementary-34-111",
+              "en": "sparrow",
+              "ko": "n.참새"
+            },
+            {
+              "id": "elementary-34-112",
+              "en": "athlete",
+              "ko": "n.운동선수"
+            },
+            {
+              "id": "elementary-34-113",
+              "en": "drug",
+              "ko": "n.약, 마약"
+            },
+            {
+              "id": "elementary-34-114",
+              "en": "North",
+              "ko": "n.북쪽"
+            },
+            {
+              "id": "elementary-34-115",
+              "en": "climb",
+              "ko": "v.오르다, 기어오르다"
+            },
+            {
+              "id": "elementary-34-116",
+              "en": "fill",
+              "ko": "v.채우다"
+            },
+            {
+              "id": "elementary-34-117",
+              "en": "sunlight",
+              "ko": "n.햇빛"
+            },
+            {
+              "id": "elementary-34-118",
+              "en": "national",
+              "ko": "adj.국민의, 국가의"
+            },
+            {
+              "id": "elementary-34-119",
+              "en": "receive",
+              "ko": "v.받다"
+            },
+            {
+              "id": "elementary-34-120",
+              "en": "another",
+              "ko": "n.다른 하나의; 다른 것"
+            },
+            {
+              "id": "elementary-34-121",
+              "en": "remember",
+              "ko": "v.기억하다"
+            },
+            {
+              "id": "elementary-34-122",
+              "en": "sheep",
+              "ko": "n.양"
+            },
+            {
+              "id": "elementary-34-123",
+              "en": "several",
+              "ko": "pron.몇 사람의, 몇몇의"
+            },
+            {
+              "id": "elementary-34-124",
+              "en": "tray",
+              "ko": "n.쟁반"
+            },
+            {
+              "id": "elementary-34-125",
+              "en": "piece",
+              "ko": "n.한 장, 한 조각"
+            },
+            {
+              "id": "elementary-34-126",
+              "en": "honor",
+              "ko": "n.영광"
+            },
+            {
+              "id": "elementary-34-127",
+              "en": "March",
+              "ko": "n.3월"
+            },
+            {
+              "id": "elementary-34-128",
+              "en": "imagine",
+              "ko": "v.상상하다"
+            },
+            {
+              "id": "elementary-34-129",
+              "en": "problem",
+              "ko": "n.문제"
+            },
+            {
+              "id": "elementary-34-130",
+              "en": "dental",
+              "ko": "adj.이의, 치과의"
+            },
+            {
+              "id": "elementary-34-131",
+              "en": "somebody",
+              "ko": "pron.어떤 사람, 누군가"
+            },
+            {
+              "id": "elementary-34-132",
+              "en": "deer",
+              "ko": "n.사슴"
+            },
+            {
+              "id": "elementary-34-133",
+              "en": "history",
+              "ko": "n.역사"
+            },
+            {
+              "id": "elementary-34-134",
+              "en": "blackboard",
+              "ko": "n.칠판"
+            },
+            {
+              "id": "elementary-34-135",
+              "en": "playground",
+              "ko": "n.운동장, 놀이터"
+            },
+            {
+              "id": "elementary-34-136",
+              "en": "clothes",
+              "ko": "n.옷"
+            },
+            {
+              "id": "elementary-34-137",
+              "en": "hurt",
+              "ko": "v.다치게 하다, 아프게 하다"
+            },
+            {
+              "id": "elementary-34-138",
+              "en": "enough",
+              "ko": "adv.충분한, 충분히"
+            },
+            {
+              "id": "elementary-34-139",
+              "en": "supper",
+              "ko": "n.저녁 식사"
+            },
+            {
+              "id": "elementary-34-140",
+              "en": "travel",
+              "ko": "v.여행하다; 여행"
+            },
+            {
+              "id": "elementary-34-141",
+              "en": "military",
+              "ko": "adj.군대의"
+            },
+            {
+              "id": "elementary-34-142",
+              "en": "tired",
+              "ko": "adj.피곤한"
+            },
+            {
+              "id": "elementary-34-143",
+              "en": "fury",
+              "ko": "n.격분"
+            },
+            {
+              "id": "elementary-34-144",
+              "en": "forgive",
+              "ko": "v.용서하다"
+            },
+            {
+              "id": "elementary-34-145",
+              "en": "turkey",
+              "ko": "n.칠면조"
+            },
+            {
+              "id": "elementary-34-146",
+              "en": "southern",
+              "ko": "adj.남쪽의"
+            }
+          ]
+        },
+        {
+          "id": "03",
+          "title": "DAY 03",
+          "words": [
+            {
+              "id": "elementary-34-147",
+              "en": "underwater",
+              "ko": "adj.물속의, 물속에서"
+            },
+            {
+              "id": "elementary-34-148",
+              "en": "fear",
+              "ko": "n.두려움; 두려워하다"
+            },
+            {
+              "id": "elementary-34-149",
+              "en": "speech",
+              "ko": "n.연설, 말"
+            },
+            {
+              "id": "elementary-34-150",
+              "en": "vegetable",
+              "ko": "n.야채, 채소"
+            },
+            {
+              "id": "elementary-34-151",
+              "en": "fireman",
+              "ko": "n.소방관"
+            },
+            {
+              "id": "elementary-34-152",
+              "en": "inside",
+              "ko": "pref.안쪽; 안쪽의"
+            },
+            {
+              "id": "elementary-34-153",
+              "en": "thin",
+              "ko": "adj.가는, 얇은"
+            },
+            {
+              "id": "elementary-34-154",
+              "en": "care",
+              "ko": "n.1. 조심 2. 돌보아 줌 3. 걱정; 걱정하다"
+            },
+            {
+              "id": "elementary-34-155",
+              "en": "even",
+              "ko": "adv.(심지어) ∼조차도"
+            },
+            {
+              "id": "elementary-34-156",
+              "en": "slide",
+              "ko": "v.미끄러지다; 미끄럼틀, 미끄러짐"
+            },
+            {
+              "id": "elementary-34-157",
+              "en": "watermelon",
+              "ko": "n.수박"
+            },
+            {
+              "id": "elementary-34-158",
+              "en": "woodpecker",
+              "ko": "n.딱따구리"
+            },
+            {
+              "id": "elementary-34-159",
+              "en": "snail",
+              "ko": "n.달팽이"
+            },
+            {
+              "id": "elementary-34-160",
+              "en": "fog",
+              "ko": "n.안개"
+            },
+            {
+              "id": "elementary-34-161",
+              "en": "honesty",
+              "ko": "n.정직"
+            },
+            {
+              "id": "elementary-34-162",
+              "en": "foreign",
+              "ko": "adj.외국의"
+            },
+            {
+              "id": "elementary-34-163",
+              "en": "wound",
+              "ko": "n.상처; 상처를 입히다"
+            },
+            {
+              "id": "elementary-34-164",
+              "en": "cheap",
+              "ko": "adj.값이 싼"
+            },
+            {
+              "id": "elementary-34-165",
+              "en": "hop",
+              "ko": "v.뛰다, 깡충 뛰다"
+            },
+            {
+              "id": "elementary-34-166",
+              "en": "straight",
+              "ko": "adj.똑바른, 쭉 뻗은"
+            },
+            {
+              "id": "elementary-34-167",
+              "en": "ready",
+              "ko": "adj.준비가 된"
+            },
+            {
+              "id": "elementary-34-168",
+              "en": "height",
+              "ko": "n.높이"
+            },
+            {
+              "id": "elementary-34-169",
+              "en": "coin",
+              "ko": "n.동전"
+            },
+            {
+              "id": "elementary-34-170",
+              "en": "heal",
+              "ko": "v.치료하다, 고치다"
+            },
+            {
+              "id": "elementary-34-171",
+              "en": "cow",
+              "ko": "n.암소, 젖소"
+            },
+            {
+              "id": "elementary-34-172",
+              "en": "duck",
+              "ko": "n.오리"
+            },
+            {
+              "id": "elementary-34-173",
+              "en": "provide",
+              "ko": "v.공급하다, 주다"
+            },
+            {
+              "id": "elementary-34-174",
+              "en": "elbow",
+              "ko": "n.팔꿈치"
+            },
+            {
+              "id": "elementary-34-175",
+              "en": "January",
+              "ko": "n.1월"
+            },
+            {
+              "id": "elementary-34-176",
+              "en": "bean",
+              "ko": "n.콩"
+            },
+            {
+              "id": "elementary-34-177",
+              "en": "hill",
+              "ko": "n.언덕"
+            },
+            {
+              "id": "elementary-34-178",
+              "en": "lead",
+              "ko": "v.이끌다"
+            },
+            {
+              "id": "elementary-34-179",
+              "en": "monster",
+              "ko": "n.괴물"
+            },
+            {
+              "id": "elementary-34-180",
+              "en": "cart",
+              "ko": "n.손수레"
+            },
+            {
+              "id": "elementary-34-181",
+              "en": "sore",
+              "ko": "adj.아픈, 쓰린"
+            },
+            {
+              "id": "elementary-34-182",
+              "en": "pull",
+              "ko": "v.끌어당기다"
+            },
+            {
+              "id": "elementary-34-183",
+              "en": "anywhere",
+              "ko": "adv.어디에도"
+            },
+            {
+              "id": "elementary-34-184",
+              "en": "beggar",
+              "ko": "n.거지"
+            },
+            {
+              "id": "elementary-34-185",
+              "en": "prison",
+              "ko": "n.감옥"
+            },
+            {
+              "id": "elementary-34-186",
+              "en": "bubble",
+              "ko": "n.거품, 비눗방울"
+            },
+            {
+              "id": "elementary-34-187",
+              "en": "apologize",
+              "ko": "v.사과하다"
+            },
+            {
+              "id": "elementary-34-188",
+              "en": "meal",
+              "ko": "n.식사"
+            },
+            {
+              "id": "elementary-34-189",
+              "en": "owl",
+              "ko": "n.올빼미"
+            },
+            {
+              "id": "elementary-34-190",
+              "en": "choose",
+              "ko": "v.선택하다"
+            },
+            {
+              "id": "elementary-34-191",
+              "en": "rough",
+              "ko": "adj.거친, 험한"
+            },
+            {
+              "id": "elementary-34-192",
+              "en": "throat",
+              "ko": "n.목구멍"
+            },
+            {
+              "id": "elementary-34-193",
+              "en": "hurry",
+              "ko": "v.서두르다; 서두름"
+            },
+            {
+              "id": "elementary-34-194",
+              "en": "sail",
+              "ko": "v.항해하다"
+            },
+            {
+              "id": "elementary-34-195",
+              "en": "weapon",
+              "ko": "n.무기"
+            },
+            {
+              "id": "elementary-34-196",
+              "en": "someone",
+              "ko": "pron.어떤 사람, 누군가"
+            },
+            {
+              "id": "elementary-34-197",
+              "en": "rice",
+              "ko": "n.쌀, 밥"
+            },
+            {
+              "id": "elementary-34-198",
+              "en": "wedding",
+              "ko": "n.결혼, 결혼식"
+            },
+            {
+              "id": "elementary-34-199",
+              "en": "unkind",
+              "ko": "adj.불친절한"
+            },
+            {
+              "id": "elementary-34-200",
+              "en": "able",
+              "ko": "adj.~할 수 있는"
+            },
+            {
+              "id": "elementary-34-201",
+              "en": "cough",
+              "ko": "n.기침"
+            },
+            {
+              "id": "elementary-34-202",
+              "en": "finish",
+              "ko": "v.마치다, 끝나다"
+            },
+            {
+              "id": "elementary-34-203",
+              "en": "twinkle",
+              "ko": "v.반짝반짝 빛나다"
+            },
+            {
+              "id": "elementary-34-204",
+              "en": "horror",
+              "ko": "n.공포"
+            },
+            {
+              "id": "elementary-34-205",
+              "en": "hang",
+              "ko": "v.매달다, 매달리다"
+            },
+            {
+              "id": "elementary-34-206",
+              "en": "celebrate",
+              "ko": "v.축하하다"
+            },
+            {
+              "id": "elementary-34-207",
+              "en": "garlic",
+              "ko": "n.마늘"
+            },
+            {
+              "id": "elementary-34-208",
+              "en": "scissors",
+              "ko": "n.가위"
+            },
+            {
+              "id": "elementary-34-209",
+              "en": "laugh",
+              "ko": "v.웃다"
+            },
+            {
+              "id": "elementary-34-210",
+              "en": "behind",
+              "ko": "adj.뒤에"
+            },
+            {
+              "id": "elementary-34-211",
+              "en": "goose",
+              "ko": "n.거위 (복수형은 geese)"
+            },
+            {
+              "id": "elementary-34-212",
+              "en": "castle",
+              "ko": "n.성"
+            },
+            {
+              "id": "elementary-34-213",
+              "en": "donkey",
+              "ko": "n.당나귀"
+            },
+            {
+              "id": "elementary-34-214",
+              "en": "palace",
+              "ko": "n.궁전"
+            },
+            {
+              "id": "elementary-34-215",
+              "en": "self",
+              "ko": "n.자기, 자신"
+            },
+            {
+              "id": "elementary-34-216",
+              "en": "branch",
+              "ko": "n.나뭇가지"
+            },
+            {
+              "id": "elementary-34-217",
+              "en": "pillow",
+              "ko": "n.베개"
+            },
+            {
+              "id": "elementary-34-218",
+              "en": "musician",
+              "ko": "n.음악가"
+            },
+            {
+              "id": "elementary-34-219",
+              "en": "lock",
+              "ko": "v.자물쇠; 잠그다"
+            }
+          ]
+        },
+        {
+          "id": "04",
+          "title": "DAY 04",
+          "words": [
+            {
+              "id": "elementary-34-220",
+              "en": "float",
+              "ko": "v.뜨다, 띄우다,"
+            },
+            {
+              "id": "elementary-34-221",
+              "en": "bring",
+              "ko": "v.가져오다, 데려오다"
+            },
+            {
+              "id": "elementary-34-222",
+              "en": "unhappy",
+              "ko": "adj.불행한"
+            },
+            {
+              "id": "elementary-34-223",
+              "en": "teen",
+              "ko": "n.십대; 십대의"
+            },
+            {
+              "id": "elementary-34-224",
+              "en": "trouble",
+              "ko": "n.문제, 곤란함"
+            },
+            {
+              "id": "elementary-34-225",
+              "en": "both",
+              "ko": "pron.양쪽의, 둘 다의"
+            },
+            {
+              "id": "elementary-34-226",
+              "en": "country",
+              "ko": "n.1. 시골 2. 나라"
+            },
+            {
+              "id": "elementary-34-227",
+              "en": "dozen",
+              "ko": "n.12개"
+            },
+            {
+              "id": "elementary-34-228",
+              "en": "board",
+              "ko": "n.판자"
+            },
+            {
+              "id": "elementary-34-229",
+              "en": "hug",
+              "ko": "v.껴안다, 포옹하다"
+            },
+            {
+              "id": "elementary-34-230",
+              "en": "popular",
+              "ko": "adj.인기 있는"
+            },
+            {
+              "id": "elementary-34-231",
+              "en": "shy",
+              "ko": "adj.수줍어하는"
+            },
+            {
+              "id": "elementary-34-232",
+              "en": "cousin",
+              "ko": "n.사촌, 친척"
+            },
+            {
+              "id": "elementary-34-233",
+              "en": "snake",
+              "ko": "n.뱀"
+            },
+            {
+              "id": "elementary-34-234",
+              "en": "age",
+              "ko": "n.나이, 시대"
+            },
+            {
+              "id": "elementary-34-235",
+              "en": "lesson",
+              "ko": "n.수업"
+            },
+            {
+              "id": "elementary-34-236",
+              "en": "China",
+              "ko": "n.중국"
+            },
+            {
+              "id": "elementary-34-237",
+              "en": "wide",
+              "ko": "adj.넓은"
+            },
+            {
+              "id": "elementary-34-238",
+              "en": "beside",
+              "ko": "pref.~와 나란히, 곁에"
+            },
+            {
+              "id": "elementary-34-239",
+              "en": "garbage",
+              "ko": "n.쓰레기"
+            },
+            {
+              "id": "elementary-34-240",
+              "en": "traffic",
+              "ko": "n.교통"
+            },
+            {
+              "id": "elementary-34-241",
+              "en": "than",
+              "ko": "pref.~에 비하여, ~와 비교하여"
+            },
+            {
+              "id": "elementary-34-242",
+              "en": "march",
+              "ko": "n.행진"
+            },
+            {
+              "id": "elementary-34-243",
+              "en": "company",
+              "ko": "n.회사"
+            },
+            {
+              "id": "elementary-34-244",
+              "en": "soap",
+              "ko": "n.비누"
+            },
+            {
+              "id": "elementary-34-245",
+              "en": "frog",
+              "ko": "n.개구리"
+            },
+            {
+              "id": "elementary-34-246",
+              "en": "gun",
+              "ko": "n.총"
+            },
+            {
+              "id": "elementary-34-247",
+              "en": "handkerchief",
+              "ko": "n.손수건"
+            },
+            {
+              "id": "elementary-34-248",
+              "en": "then",
+              "ko": "adv.그때, 그 다음에"
+            },
+            {
+              "id": "elementary-34-249",
+              "en": "village",
+              "ko": "n.마을"
+            },
+            {
+              "id": "elementary-34-250",
+              "en": "fry",
+              "ko": "n.튀김; 튀기다"
+            },
+            {
+              "id": "elementary-34-251",
+              "en": "giant",
+              "ko": "n.거인; 거대한"
+            },
+            {
+              "id": "elementary-34-252",
+              "en": "leave",
+              "ko": "v.1. 떠나다 2. 남겨두다"
+            },
+            {
+              "id": "elementary-34-253",
+              "en": "delicious",
+              "ko": "adj.맛있는"
+            },
+            {
+              "id": "elementary-34-254",
+              "en": "tooth",
+              "ko": "n.이, 치아 (복수 형태는 teeth)"
+            },
+            {
+              "id": "elementary-34-255",
+              "en": "classmate",
+              "ko": "n.학급친구"
+            },
+            {
+              "id": "elementary-34-256",
+              "en": "camel",
+              "ko": "n.낙타"
+            },
+            {
+              "id": "elementary-34-257",
+              "en": "wealth",
+              "ko": "n.부, 재산"
+            },
+            {
+              "id": "elementary-34-258",
+              "en": "once",
+              "ko": "adv.한 번"
+            },
+            {
+              "id": "elementary-34-259",
+              "en": "upstairs",
+              "ko": "n.위층; 위층에"
+            },
+            {
+              "id": "elementary-34-260",
+              "en": "autumn",
+              "ko": "n.가을"
+            },
+            {
+              "id": "elementary-34-261",
+              "en": "dolphin",
+              "ko": "n.돌고래"
+            },
+            {
+              "id": "elementary-34-262",
+              "en": "culture",
+              "ko": "n.문화"
+            },
+            {
+              "id": "elementary-34-263",
+              "en": "magical",
+              "ko": "adj.마술적인, 신비한"
+            },
+            {
+              "id": "elementary-34-264",
+              "en": "goal",
+              "ko": "n.1. 골 2. 목표"
+            },
+            {
+              "id": "elementary-34-265",
+              "en": "turtle",
+              "ko": "n.거북이"
+            },
+            {
+              "id": "elementary-34-266",
+              "en": "early",
+              "ko": "a.일찍, 이른"
+            },
+            {
+              "id": "elementary-34-267",
+              "en": "weak",
+              "ko": "adj.약한, 힘이 없는"
+            },
+            {
+              "id": "elementary-34-268",
+              "en": "sand",
+              "ko": "n.모래"
+            },
+            {
+              "id": "elementary-34-269",
+              "en": "hate",
+              "ko": "v.미워하다"
+            },
+            {
+              "id": "elementary-34-270",
+              "en": "theater",
+              "ko": "n.극장"
+            },
+            {
+              "id": "elementary-34-271",
+              "en": "easy",
+              "ko": "adj.쉬운"
+            },
+            {
+              "id": "elementary-34-272",
+              "en": "sharp",
+              "ko": "adj.날카로운, 뾰족한"
+            },
+            {
+              "id": "elementary-34-273",
+              "en": "bakery",
+              "ko": "n.빵집, 제과점"
+            },
+            {
+              "id": "elementary-34-274",
+              "en": "doll",
+              "ko": "n.인형"
+            },
+            {
+              "id": "elementary-34-275",
+              "en": "orchard",
+              "ko": "n.과수원"
+            },
+            {
+              "id": "elementary-34-276",
+              "en": "muscle",
+              "ko": "n.근육"
+            },
+            {
+              "id": "elementary-34-277",
+              "en": "South",
+              "ko": "n.남쪽"
+            },
+            {
+              "id": "elementary-34-278",
+              "en": "adventure",
+              "ko": "n.모험"
+            },
+            {
+              "id": "elementary-34-279",
+              "en": "aloud",
+              "ko": "adv.큰 소리로"
+            },
+            {
+              "id": "elementary-34-280",
+              "en": "triangle",
+              "ko": "n.1. 삼각형 2. 트라이앵글(악기)"
+            },
+            {
+              "id": "elementary-34-281",
+              "en": "hawk",
+              "ko": "n.매"
+            },
+            {
+              "id": "elementary-34-282",
+              "en": "hell",
+              "ko": "n.지옥"
+            },
+            {
+              "id": "elementary-34-283",
+              "en": "iron",
+              "ko": "n.철"
+            },
+            {
+              "id": "elementary-34-284",
+              "en": "seed",
+              "ko": "n.씨, 씨앗"
+            },
+            {
+              "id": "elementary-34-285",
+              "en": "sunny",
+              "ko": "adj.화창한, 햇볕이 내리쬐는"
+            },
+            {
+              "id": "elementary-34-286",
+              "en": "danger",
+              "ko": "n.위험"
+            },
+            {
+              "id": "elementary-34-287",
+              "en": "hasty",
+              "ko": "adj.서두르는"
+            },
+            {
+              "id": "elementary-34-288",
+              "en": "grace",
+              "ko": "n.우아함"
+            },
+            {
+              "id": "elementary-34-289",
+              "en": "habit",
+              "ko": "n.습관, 버릇"
+            },
+            {
+              "id": "elementary-34-290",
+              "en": "wet",
+              "ko": "adj.젖은"
+            },
+            {
+              "id": "elementary-34-291",
+              "en": "fruit",
+              "ko": "n.과일"
+            },
+            {
+              "id": "elementary-34-292",
+              "en": "angry",
+              "ko": "adj.화가 난"
+            }
+          ]
+        },
+        {
+          "id": "05",
+          "title": "DAY 05",
+          "words": [
+            {
+              "id": "elementary-34-293",
+              "en": "send",
+              "ko": "v.보내다"
+            },
+            {
+              "id": "elementary-34-294",
+              "en": "noisy",
+              "ko": "adj.시끄러운"
+            },
+            {
+              "id": "elementary-34-295",
+              "en": "degree",
+              "ko": "n.정도, 등급"
+            },
+            {
+              "id": "elementary-34-296",
+              "en": "friendship",
+              "ko": "n.우정"
+            },
+            {
+              "id": "elementary-34-297",
+              "en": "mill",
+              "ko": "n.방앗간"
+            },
+            {
+              "id": "elementary-34-298",
+              "en": "glass",
+              "ko": "n.유리"
+            },
+            {
+              "id": "elementary-34-299",
+              "en": "mushroom",
+              "ko": "n.버섯"
+            },
+            {
+              "id": "elementary-34-300",
+              "en": "(swimming) pool",
+              "ko": "n.수영장"
+            },
+            {
+              "id": "elementary-34-301",
+              "en": "enemy",
+              "ko": "n.적, 원수"
+            },
+            {
+              "id": "elementary-34-302",
+              "en": "gym",
+              "ko": "n.체육관"
+            },
+            {
+              "id": "elementary-34-303",
+              "en": "windy",
+              "ko": "adj.바람이 많이 부는"
+            },
+            {
+              "id": "elementary-34-304",
+              "en": "earth",
+              "ko": "n.지구, 땅"
+            },
+            {
+              "id": "elementary-34-305",
+              "en": "foolish",
+              "ko": "adj.어리석은, 바보 같은"
+            },
+            {
+              "id": "elementary-34-306",
+              "en": "June",
+              "ko": "n.6월"
+            },
+            {
+              "id": "elementary-34-307",
+              "en": "scare",
+              "ko": "v.겁주다"
+            },
+            {
+              "id": "elementary-34-308",
+              "en": "believe",
+              "ko": "v.믿다"
+            },
+            {
+              "id": "elementary-34-309",
+              "en": "wave",
+              "ko": "n.파도, 물결"
+            },
+            {
+              "id": "elementary-34-310",
+              "en": "candle",
+              "ko": "n.초"
+            },
+            {
+              "id": "elementary-34-311",
+              "en": "until(= till)",
+              "ko": "pref.~까지, ~할 때까지"
+            },
+            {
+              "id": "elementary-34-312",
+              "en": "each",
+              "ko": "pron.각각의, 각자의; 각자"
+            },
+            {
+              "id": "elementary-34-313",
+              "en": "dark",
+              "ko": "adj.어두운"
+            },
+            {
+              "id": "elementary-34-314",
+              "en": "mouse",
+              "ko": "n.생쥐 (복수 형태는 mice)"
+            },
+            {
+              "id": "elementary-34-315",
+              "en": "audience",
+              "ko": "n.청중"
+            },
+            {
+              "id": "elementary-34-316",
+              "en": "pass",
+              "ko": "v.1. 건네주다 2. 통과하다"
+            },
+            {
+              "id": "elementary-34-317",
+              "en": "die",
+              "ko": "v.죽다, 사망하다"
+            },
+            {
+              "id": "elementary-34-318",
+              "en": "foggy",
+              "ko": "adj.안개 낀"
+            },
+            {
+              "id": "elementary-34-319",
+              "en": "free",
+              "ko": "adj.자유로운"
+            },
+            {
+              "id": "elementary-34-320",
+              "en": "exercise",
+              "ko": "n.운동; 운동하다"
+            },
+            {
+              "id": "elementary-34-321",
+              "en": "reason",
+              "ko": "n.이유"
+            },
+            {
+              "id": "elementary-34-322",
+              "en": "excite",
+              "ko": "v.흥분시키다"
+            },
+            {
+              "id": "elementary-34-323",
+              "en": "grand",
+              "ko": "adj.웅장한"
+            },
+            {
+              "id": "elementary-34-324",
+              "en": "lazy",
+              "ko": "adj.게으른"
+            },
+            {
+              "id": "elementary-34-325",
+              "en": "dirty",
+              "ko": "adj.더러운"
+            },
+            {
+              "id": "elementary-34-326",
+              "en": "set",
+              "ko": "v.놓다"
+            },
+            {
+              "id": "elementary-34-327",
+              "en": "sudden",
+              "ko": "adj.갑작스러운"
+            },
+            {
+              "id": "elementary-34-328",
+              "en": "riddle",
+              "ko": "n.수수께끼"
+            },
+            {
+              "id": "elementary-34-329",
+              "en": "eel",
+              "ko": "n.뱀장어"
+            },
+            {
+              "id": "elementary-34-330",
+              "en": "lip",
+              "ko": "n.입술"
+            },
+            {
+              "id": "elementary-34-331",
+              "en": "moment",
+              "ko": "n.순간"
+            },
+            {
+              "id": "elementary-34-332",
+              "en": "sad",
+              "ko": "adj.슬픈"
+            },
+            {
+              "id": "elementary-34-333",
+              "en": "volleyball",
+              "ko": "n.배구"
+            },
+            {
+              "id": "elementary-34-334",
+              "en": "begin",
+              "ko": "v.시작하다"
+            },
+            {
+              "id": "elementary-34-335",
+              "en": "bark",
+              "ko": "v.짖다"
+            },
+            {
+              "id": "elementary-34-336",
+              "en": "roommate",
+              "ko": "n.한 방 사람, 같이 방을 쓰는 친구"
+            },
+            {
+              "id": "elementary-34-337",
+              "en": "cheer",
+              "ko": "n.응원, 격려"
+            },
+            {
+              "id": "elementary-34-338",
+              "en": "bee",
+              "ko": "n.꿀벌"
+            },
+            {
+              "id": "elementary-34-339",
+              "en": "May",
+              "ko": "n.5월"
+            },
+            {
+              "id": "elementary-34-340",
+              "en": "beat",
+              "ko": "v.1. 때리다 2. 이기다"
+            },
+            {
+              "id": "elementary-34-341",
+              "en": "stomach",
+              "ko": "n.위"
+            },
+            {
+              "id": "elementary-34-342",
+              "en": "lovely",
+              "ko": "adj.사랑스러운"
+            },
+            {
+              "id": "elementary-34-343",
+              "en": "bored",
+              "ko": "adj.지루한"
+            },
+            {
+              "id": "elementary-34-344",
+              "en": "leaf",
+              "ko": "n.잎 (복수. leaves)"
+            },
+            {
+              "id": "elementary-34-345",
+              "en": "different",
+              "ko": "adj.서로 다른"
+            },
+            {
+              "id": "elementary-34-346",
+              "en": "shut",
+              "ko": "v.닫다"
+            },
+            {
+              "id": "elementary-34-347",
+              "en": "dawn",
+              "ko": "n.새벽녘"
+            },
+            {
+              "id": "elementary-34-348",
+              "en": "future",
+              "ko": "n.미래"
+            },
+            {
+              "id": "elementary-34-349",
+              "en": "grandfather",
+              "ko": "n.할아버지"
+            },
+            {
+              "id": "elementary-34-350",
+              "en": "bathroom",
+              "ko": "n.화장실, 욕실"
+            },
+            {
+              "id": "elementary-34-351",
+              "en": "miss",
+              "ko": "v.1. (기회, 버스, 목표한 것 등을) 놓치다 2. 그리워하다"
+            },
+            {
+              "id": "elementary-34-352",
+              "en": "glory",
+              "ko": "n.영광"
+            },
+            {
+              "id": "elementary-34-353",
+              "en": "full",
+              "ko": "adj.가득한"
+            },
+            {
+              "id": "elementary-34-354",
+              "en": "because",
+              "ko": "conj.~ 때문에"
+            },
+            {
+              "id": "elementary-34-355",
+              "en": "grandmother",
+              "ko": "n.할머니, 조모"
+            },
+            {
+              "id": "elementary-34-356",
+              "en": "loser",
+              "ko": "n.(경쟁에서) 패자, 패배자"
+            },
+            {
+              "id": "elementary-34-357",
+              "en": "weight",
+              "ko": "n.무게, 중량"
+            },
+            {
+              "id": "elementary-34-358",
+              "en": "other",
+              "ko": "adj.다른; 다른 것"
+            },
+            {
+              "id": "elementary-34-359",
+              "en": "convenience",
+              "ko": "n.편의, 편리"
+            },
+            {
+              "id": "elementary-34-360",
+              "en": "cost",
+              "ko": "n.가격; ~의 비용이 들다"
+            },
+            {
+              "id": "elementary-34-361",
+              "en": "length",
+              "ko": "n.길이"
+            },
+            {
+              "id": "elementary-34-362",
+              "en": "bath",
+              "ko": "n.목욕"
+            },
+            {
+              "id": "elementary-34-363",
+              "en": "ill",
+              "ko": "adj.병든"
+            },
+            {
+              "id": "elementary-34-364",
+              "en": "shower",
+              "ko": "n.1. 샤워(하기) 2. 소나기"
+            },
+            {
+              "id": "elementary-34-365",
+              "en": "greenhouse",
+              "ko": "n.온실"
+            }
+          ]
+        },
+        {
+          "id": "06",
+          "title": "DAY 06",
+          "words": [
+            {
+              "id": "elementary-34-366",
+              "en": "subway",
+              "ko": "n.지하철, 지하도"
+            },
+            {
+              "id": "elementary-34-367",
+              "en": "burn",
+              "ko": "v.타다, 불태우다"
+            },
+            {
+              "id": "elementary-34-368",
+              "en": "voice",
+              "ko": "n.목소리"
+            },
+            {
+              "id": "elementary-34-369",
+              "en": "vinegar",
+              "ko": "n.식초"
+            },
+            {
+              "id": "elementary-34-370",
+              "en": "cash",
+              "ko": "n.현금"
+            },
+            {
+              "id": "elementary-34-371",
+              "en": "lonely",
+              "ko": "adj.외로운"
+            },
+            {
+              "id": "elementary-34-372",
+              "en": "courage",
+              "ko": "n.용기"
+            },
+            {
+              "id": "elementary-34-373",
+              "en": "harmony",
+              "ko": "n.조화, 조화로움"
+            },
+            {
+              "id": "elementary-34-374",
+              "en": "bat",
+              "ko": "n.1. 박쥐 2. (야구) 배트"
+            },
+            {
+              "id": "elementary-34-375",
+              "en": "drop",
+              "ko": "v.떨어지다, 떨어뜨리다"
+            },
+            {
+              "id": "elementary-34-376",
+              "en": "alarm",
+              "ko": "n.놀람, 경보; 놀라게 하다"
+            },
+            {
+              "id": "elementary-34-377",
+              "en": "bridge",
+              "ko": "n.다리"
+            },
+            {
+              "id": "elementary-34-378",
+              "en": "purse",
+              "ko": "n.지갑"
+            },
+            {
+              "id": "elementary-34-379",
+              "en": "senior",
+              "ko": "adj.손위의; 연장자"
+            },
+            {
+              "id": "elementary-34-380",
+              "en": "fail",
+              "ko": "v.실패하다"
+            },
+            {
+              "id": "elementary-34-381",
+              "en": "hungry",
+              "ko": "adj.배고픈"
+            },
+            {
+              "id": "elementary-34-382",
+              "en": "November",
+              "ko": "n.11월"
+            },
+            {
+              "id": "elementary-34-383",
+              "en": "bottle",
+              "ko": "n.병"
+            },
+            {
+              "id": "elementary-34-384",
+              "en": "strike",
+              "ko": "v.치다"
+            },
+            {
+              "id": "elementary-34-385",
+              "en": "outside",
+              "ko": "n.바깥쪽; 바깥쪽의"
+            },
+            {
+              "id": "elementary-34-386",
+              "en": "spider",
+              "ko": "n.거미"
+            },
+            {
+              "id": "elementary-34-387",
+              "en": "quarrel",
+              "ko": "n.싸움; 싸우다"
+            },
+            {
+              "id": "elementary-34-388",
+              "en": "meat",
+              "ko": "n.고기"
+            },
+            {
+              "id": "elementary-34-389",
+              "en": "headache",
+              "ko": "n.두통"
+            },
+            {
+              "id": "elementary-34-390",
+              "en": "ache",
+              "ko": "n.아픔; 아프다"
+            },
+            {
+              "id": "elementary-34-391",
+              "en": "wheel",
+              "ko": "n.수레바퀴, (자동차의) 핸들"
+            },
+            {
+              "id": "elementary-34-392",
+              "en": "enter",
+              "ko": "v.들어가다"
+            },
+            {
+              "id": "elementary-34-393",
+              "en": "throw",
+              "ko": "v.던지다"
+            },
+            {
+              "id": "elementary-34-394",
+              "en": "bull",
+              "ko": "n.황소"
+            },
+            {
+              "id": "elementary-34-395",
+              "en": "floor",
+              "ko": "n.바닥, 층"
+            },
+            {
+              "id": "elementary-34-396",
+              "en": "force",
+              "ko": "n.힘, 무력"
+            },
+            {
+              "id": "elementary-34-397",
+              "en": "decide",
+              "ko": "v.결심하다, 결정하다"
+            },
+            {
+              "id": "elementary-34-398",
+              "en": "valley",
+              "ko": "n.계곡"
+            },
+            {
+              "id": "elementary-34-399",
+              "en": "flash",
+              "ko": "v.번쩍이다, 빛나다; 번쩍 빛남"
+            },
+            {
+              "id": "elementary-34-400",
+              "en": "fall",
+              "ko": "v.1. 떨어지다 2. 가을"
+            },
+            {
+              "id": "elementary-34-401",
+              "en": "chop",
+              "ko": "v.자르다, 팍팍 찍다"
+            },
+            {
+              "id": "elementary-34-402",
+              "en": "order",
+              "ko": "n.1. 명령; 명령하다 2. 주문하다"
+            },
+            {
+              "id": "elementary-34-403",
+              "en": "lawn",
+              "ko": "n.잔디, 잔디밭"
+            },
+            {
+              "id": "elementary-34-404",
+              "en": "pleasure",
+              "ko": "n.기쁨, 즐거움"
+            },
+            {
+              "id": "elementary-34-405",
+              "en": "cancel",
+              "ko": "v.취소하다"
+            },
+            {
+              "id": "elementary-34-406",
+              "en": "mix",
+              "ko": "v.섞다, 혼합하다"
+            },
+            {
+              "id": "elementary-34-407",
+              "en": "sometimes",
+              "ko": "adv.때때로"
+            },
+            {
+              "id": "elementary-34-408",
+              "en": "plant",
+              "ko": "n.식물; 심다"
+            },
+            {
+              "id": "elementary-34-409",
+              "en": "heat",
+              "ko": "n.열; 가열하다"
+            },
+            {
+              "id": "elementary-34-410",
+              "en": "quick",
+              "ko": "adj.빠른"
+            },
+            {
+              "id": "elementary-34-411",
+              "en": "pain",
+              "ko": "n.아픔, 고통"
+            },
+            {
+              "id": "elementary-34-412",
+              "en": "shark",
+              "ko": "n.상어"
+            },
+            {
+              "id": "elementary-34-413",
+              "en": "unbelievable",
+              "ko": "adj.믿을 수 없는, 믿겨지지 않는"
+            },
+            {
+              "id": "elementary-34-414",
+              "en": "carrot",
+              "ko": "n.당근"
+            },
+            {
+              "id": "elementary-34-415",
+              "en": "cook",
+              "ko": "v.요리하다; 요리사"
+            },
+            {
+              "id": "elementary-34-416",
+              "en": "underground",
+              "ko": "adj.지하의; 지하"
+            },
+            {
+              "id": "elementary-34-417",
+              "en": "assist",
+              "ko": "v.돕다"
+            },
+            {
+              "id": "elementary-34-418",
+              "en": "December",
+              "ko": "n.12월"
+            },
+            {
+              "id": "elementary-34-419",
+              "en": "steal",
+              "ko": "v.훔치다"
+            },
+            {
+              "id": "elementary-34-420",
+              "en": "daughter",
+              "ko": "n.딸"
+            },
+            {
+              "id": "elementary-34-421",
+              "en": "September",
+              "ko": "n.9월"
+            },
+            {
+              "id": "elementary-34-422",
+              "en": "October",
+              "ko": "n.10월"
+            },
+            {
+              "id": "elementary-34-423",
+              "en": "northern",
+              "ko": "adj.북쪽의"
+            },
+            {
+              "id": "elementary-34-424",
+              "en": "lamb",
+              "ko": "n.어린 양, 양고기"
+            },
+            {
+              "id": "elementary-34-425",
+              "en": "dead",
+              "ko": "adj.죽은"
+            },
+            {
+              "id": "elementary-34-426",
+              "en": "hole",
+              "ko": "n.구멍"
+            },
+            {
+              "id": "elementary-34-427",
+              "en": "agree",
+              "ko": "v.동의하다"
+            },
+            {
+              "id": "elementary-34-428",
+              "en": "between",
+              "ko": "adv.~의 사이에"
+            },
+            {
+              "id": "elementary-34-429",
+              "en": "prize",
+              "ko": "n.상, 상품"
+            },
+            {
+              "id": "elementary-34-430",
+              "en": "beer",
+              "ko": "n.맥주"
+            },
+            {
+              "id": "elementary-34-431",
+              "en": "tail",
+              "ko": "n.꼬리"
+            },
+            {
+              "id": "elementary-34-432",
+              "en": "kindergarten",
+              "ko": "n.유치원"
+            },
+            {
+              "id": "elementary-34-433",
+              "en": "clear",
+              "ko": "adj.맑은, 깨끗한; 깨끗이 치우다"
+            },
+            {
+              "id": "elementary-34-434",
+              "en": "build",
+              "ko": "v.건축하다"
+            },
+            {
+              "id": "elementary-34-435",
+              "en": "cotton",
+              "ko": "n.솜, 목화"
+            },
+            {
+              "id": "elementary-34-436",
+              "en": "circle",
+              "ko": "n.원"
+            },
+            {
+              "id": "elementary-34-437",
+              "en": "goldfish",
+              "ko": "n.금붕어"
+            },
+            {
+              "id": "elementary-34-438",
+              "en": "claw",
+              "ko": "n.발톱"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elementary-56",
+      "title": "초등학생 기본 영단어 5·6학년",
+      "days": [
+        {
+          "id": "01",
+          "title": "DAY 01",
+          "words": [
+            {
+              "id": "elementary-56-001",
+              "en": "chill",
+              "ko": "adj.쌀쌀한; 냉기"
+            },
+            {
+              "id": "elementary-56-002",
+              "en": "mummy",
+              "ko": "n.미라"
+            },
+            {
+              "id": "elementary-56-003",
+              "en": "chase",
+              "ko": "v.쫓다, 추적하다"
+            },
+            {
+              "id": "elementary-56-004",
+              "en": "injure",
+              "ko": "v.상처를 입히다"
+            },
+            {
+              "id": "elementary-56-005",
+              "en": "judge",
+              "ko": "n.판사; 판단하다"
+            },
+            {
+              "id": "elementary-56-006",
+              "en": "physical",
+              "ko": "adj.육체의"
+            },
+            {
+              "id": "elementary-56-007",
+              "en": "rage",
+              "ko": "n.분노; 분노하다"
+            },
+            {
+              "id": "elementary-56-008",
+              "en": "candidate",
+              "ko": "n.후보자, 지원자"
+            },
+            {
+              "id": "elementary-56-009",
+              "en": "idol",
+              "ko": "n.우상"
+            },
+            {
+              "id": "elementary-56-010",
+              "en": "outstanding",
+              "ko": "adj.눈에 띄는, 뛰어난"
+            },
+            {
+              "id": "elementary-56-011",
+              "en": "mount",
+              "ko": "v.(산?말 등에) 오르다; 산"
+            },
+            {
+              "id": "elementary-56-012",
+              "en": "separate",
+              "ko": "v.분리하다"
+            },
+            {
+              "id": "elementary-56-013",
+              "en": "spread",
+              "ko": "v.퍼뜨리다"
+            },
+            {
+              "id": "elementary-56-014",
+              "en": "clue",
+              "ko": "n.실마리, 단서"
+            },
+            {
+              "id": "elementary-56-015",
+              "en": "report",
+              "ko": "v.보고하다; 보고서"
+            },
+            {
+              "id": "elementary-56-016",
+              "en": "recommend",
+              "ko": "v.추천하다"
+            },
+            {
+              "id": "elementary-56-017",
+              "en": "pork",
+              "ko": "n.돼지고기"
+            },
+            {
+              "id": "elementary-56-018",
+              "en": "sculpture",
+              "ko": "n.조각품"
+            },
+            {
+              "id": "elementary-56-019",
+              "en": "arms",
+              "ko": "n.무기"
+            },
+            {
+              "id": "elementary-56-020",
+              "en": "thorn",
+              "ko": "n.(식물의) 가시"
+            },
+            {
+              "id": "elementary-56-021",
+              "en": "evidence",
+              "ko": "n.증거"
+            },
+            {
+              "id": "elementary-56-022",
+              "en": "solution",
+              "ko": "n.해결, 해답"
+            },
+            {
+              "id": "elementary-56-023",
+              "en": "purchase",
+              "ko": "v.사다, 구입하다"
+            },
+            {
+              "id": "elementary-56-024",
+              "en": "particular",
+              "ko": "adj.특별한, 특이한"
+            },
+            {
+              "id": "elementary-56-025",
+              "en": "grief",
+              "ko": "n.(큰) 슬픔"
+            },
+            {
+              "id": "elementary-56-026",
+              "en": "otherwise",
+              "ko": "adv.(만약) 그렇지 않으면"
+            },
+            {
+              "id": "elementary-56-027",
+              "en": "flee",
+              "ko": "v.달아나다"
+            },
+            {
+              "id": "elementary-56-028",
+              "en": "boil",
+              "ko": "v.끓이다"
+            },
+            {
+              "id": "elementary-56-029",
+              "en": "medicine",
+              "ko": "n.약"
+            },
+            {
+              "id": "elementary-56-030",
+              "en": "donation",
+              "ko": "n.기부"
+            },
+            {
+              "id": "elementary-56-031",
+              "en": "calm",
+              "ko": "adj.고요한, 평온한"
+            },
+            {
+              "id": "elementary-56-032",
+              "en": "unique",
+              "ko": "adj.유일한, 독특한"
+            },
+            {
+              "id": "elementary-56-033",
+              "en": "stretch",
+              "ko": "v.뻗치다, 늘이다"
+            },
+            {
+              "id": "elementary-56-034",
+              "en": "extra",
+              "ko": "adj.여분의, 여분으로"
+            },
+            {
+              "id": "elementary-56-035",
+              "en": "scent",
+              "ko": "n.향기, 냄새"
+            },
+            {
+              "id": "elementary-56-036",
+              "en": "endure",
+              "ko": "v.견디다, 참다"
+            },
+            {
+              "id": "elementary-56-037",
+              "en": "chimney",
+              "ko": "n.굴뚝"
+            },
+            {
+              "id": "elementary-56-038",
+              "en": "grocery",
+              "ko": "n.식료품류, 식품점"
+            },
+            {
+              "id": "elementary-56-039",
+              "en": "nod",
+              "ko": "v.(머리를) 끄덕이다"
+            },
+            {
+              "id": "elementary-56-040",
+              "en": "fair",
+              "ko": "adj.공정한, 정정 당당히"
+            },
+            {
+              "id": "elementary-56-041",
+              "en": "metro",
+              "ko": "n.1. 지하철 2. 수도, 대도시"
+            },
+            {
+              "id": "elementary-56-042",
+              "en": "evolve",
+              "ko": "v.발전하다, 진화하다"
+            },
+            {
+              "id": "elementary-56-043",
+              "en": "detail",
+              "ko": "n.세부 사항; 상세히 설명하다"
+            },
+            {
+              "id": "elementary-56-044",
+              "en": "manage",
+              "ko": "v.경영하다, 관리하다"
+            },
+            {
+              "id": "elementary-56-045",
+              "en": "pregnant",
+              "ko": "adj.임신한"
+            },
+            {
+              "id": "elementary-56-046",
+              "en": "fat",
+              "ko": "adj.살찐"
+            },
+            {
+              "id": "elementary-56-047",
+              "en": "range",
+              "ko": "n.범위, 구역"
+            },
+            {
+              "id": "elementary-56-048",
+              "en": "rural",
+              "ko": "adj.시골의"
+            },
+            {
+              "id": "elementary-56-049",
+              "en": "regulation",
+              "ko": "n.규칙, 규정"
+            },
+            {
+              "id": "elementary-56-050",
+              "en": "lift",
+              "ko": "v.들어 올리다"
+            },
+            {
+              "id": "elementary-56-051",
+              "en": "dot",
+              "ko": "n.점; 점을 찍다"
+            },
+            {
+              "id": "elementary-56-052",
+              "en": "sunset",
+              "ko": "n.일몰"
+            },
+            {
+              "id": "elementary-56-053",
+              "en": "ditch",
+              "ko": "n.도랑"
+            },
+            {
+              "id": "elementary-56-054",
+              "en": "region",
+              "ko": "n.지역"
+            },
+            {
+              "id": "elementary-56-055",
+              "en": "joy",
+              "ko": "n.기쁨"
+            },
+            {
+              "id": "elementary-56-056",
+              "en": "wipe",
+              "ko": "v.닦다"
+            },
+            {
+              "id": "elementary-56-057",
+              "en": "neither",
+              "ko": "v.(둘 중에서) ~쪽도 아니다"
+            },
+            {
+              "id": "elementary-56-058",
+              "en": "pack",
+              "ko": "n.꾸러미, 포장"
+            },
+            {
+              "id": "elementary-56-059",
+              "en": "eternal",
+              "ko": "adj.영원한, 변함없는"
+            },
+            {
+              "id": "elementary-56-060",
+              "en": "metal",
+              "ko": "n.금속"
+            },
+            {
+              "id": "elementary-56-061",
+              "en": "pray",
+              "ko": "v.빌다, 기원하다"
+            },
+            {
+              "id": "elementary-56-062",
+              "en": "terrible",
+              "ko": "adj.끔찍한, 심한"
+            },
+            {
+              "id": "elementary-56-063",
+              "en": "woe",
+              "ko": "n.고통, 비통"
+            },
+            {
+              "id": "elementary-56-064",
+              "en": "attach",
+              "ko": "v.붙이다"
+            },
+            {
+              "id": "elementary-56-065",
+              "en": "threat",
+              "ko": "n.위협, 협박"
+            },
+            {
+              "id": "elementary-56-066",
+              "en": "leap",
+              "ko": "n.뛰어오르다"
+            },
+            {
+              "id": "elementary-56-067",
+              "en": "tie",
+              "ko": "n.묶다, 묶는 끈"
+            },
+            {
+              "id": "elementary-56-068",
+              "en": "proper",
+              "ko": "adj.적당한, 적절한"
+            },
+            {
+              "id": "elementary-56-069",
+              "en": "agriculture",
+              "ko": "n.농업"
+            },
+            {
+              "id": "elementary-56-070",
+              "en": "razor",
+              "ko": "n.면도칼, 면도기"
+            },
+            {
+              "id": "elementary-56-071",
+              "en": "harvest",
+              "ko": "n.수확, 추수"
+            },
+            {
+              "id": "elementary-56-072",
+              "en": "opponent",
+              "ko": "n.(경기, 대회 등의) 상대, 반대자"
+            }
+          ]
+        },
+        {
+          "id": "02",
+          "title": "DAY 02",
+          "words": [
+            {
+              "id": "elementary-56-073",
+              "en": "favorite",
+              "ko": "adj.마음에 드는, 매우 좋아하는"
+            },
+            {
+              "id": "elementary-56-074",
+              "en": "trace",
+              "ko": "n.자취; 추적하다"
+            },
+            {
+              "id": "elementary-56-075",
+              "en": "contaminate",
+              "ko": "v.오염시키다, 더럽히다"
+            },
+            {
+              "id": "elementary-56-076",
+              "en": "narration",
+              "ko": "n.이야기, 서술"
+            },
+            {
+              "id": "elementary-56-077",
+              "en": "property",
+              "ko": "n.재산"
+            },
+            {
+              "id": "elementary-56-078",
+              "en": "approach",
+              "ko": "v.접근하다"
+            },
+            {
+              "id": "elementary-56-079",
+              "en": "loosen",
+              "ko": "v.느슨하게 하다, 풀다"
+            },
+            {
+              "id": "elementary-56-080",
+              "en": "seek",
+              "ko": "v.찾다"
+            },
+            {
+              "id": "elementary-56-081",
+              "en": "author",
+              "ko": "n.저자, 작가"
+            },
+            {
+              "id": "elementary-56-082",
+              "en": "eager",
+              "ko": "adj.간절히 바라는, 열망하는"
+            },
+            {
+              "id": "elementary-56-083",
+              "en": "hut",
+              "ko": "n.오두막"
+            },
+            {
+              "id": "elementary-56-084",
+              "en": "bruise",
+              "ko": "n.멍"
+            },
+            {
+              "id": "elementary-56-085",
+              "en": "surface",
+              "ko": "n.표면, 표층"
+            },
+            {
+              "id": "elementary-56-086",
+              "en": "gender",
+              "ko": "n.성(性), 성별"
+            },
+            {
+              "id": "elementary-56-087",
+              "en": "delete",
+              "ko": "v.삭제하다, 지우다"
+            },
+            {
+              "id": "elementary-56-088",
+              "en": "offer",
+              "ko": "v.1. 제공하다 2. 제안하다; 제안"
+            },
+            {
+              "id": "elementary-56-089",
+              "en": "route",
+              "ko": "n.길, 노선"
+            },
+            {
+              "id": "elementary-56-090",
+              "en": "outdoor",
+              "ko": "adj.집밖의, 야외의"
+            },
+            {
+              "id": "elementary-56-091",
+              "en": "broom",
+              "ko": "n.빗자루"
+            },
+            {
+              "id": "elementary-56-092",
+              "en": "bother",
+              "ko": "v.괴롭히다, 신경 쓰이게 하다"
+            },
+            {
+              "id": "elementary-56-093",
+              "en": "aim",
+              "ko": "v.겨누다; 목표"
+            },
+            {
+              "id": "elementary-56-094",
+              "en": "tap",
+              "ko": "v.가볍게 두드리다"
+            },
+            {
+              "id": "elementary-56-095",
+              "en": "urgent",
+              "ko": "adj.긴급한"
+            },
+            {
+              "id": "elementary-56-096",
+              "en": "FALSE",
+              "ko": "adj.그릇된, 틀린"
+            },
+            {
+              "id": "elementary-56-097",
+              "en": "divorce",
+              "ko": "n.이혼"
+            },
+            {
+              "id": "elementary-56-098",
+              "en": "baggage",
+              "ko": "n.(여행의) 수하물, 짐"
+            },
+            {
+              "id": "elementary-56-099",
+              "en": "beverage",
+              "ko": "n.음료"
+            },
+            {
+              "id": "elementary-56-100",
+              "en": "bless",
+              "ko": "v.축복하다"
+            },
+            {
+              "id": "elementary-56-101",
+              "en": "law",
+              "ko": "n.법, 법률"
+            },
+            {
+              "id": "elementary-56-102",
+              "en": "nickname",
+              "ko": "n.별명, 애칭"
+            },
+            {
+              "id": "elementary-56-103",
+              "en": "mass",
+              "ko": "n.큰 덩어리, 많은 양"
+            },
+            {
+              "id": "elementary-56-104",
+              "en": "complain",
+              "ko": "v.불평하다"
+            },
+            {
+              "id": "elementary-56-105",
+              "en": "witch",
+              "ko": "n.마녀"
+            },
+            {
+              "id": "elementary-56-106",
+              "en": "merchant",
+              "ko": "n.상인"
+            },
+            {
+              "id": "elementary-56-107",
+              "en": "drag",
+              "ko": "v.끌다, 끌고 가다"
+            },
+            {
+              "id": "elementary-56-108",
+              "en": "cheek",
+              "ko": "n.뺨, 볼"
+            },
+            {
+              "id": "elementary-56-109",
+              "en": "navigation",
+              "ko": "n.(배, 항공기의) 항해, 운항"
+            },
+            {
+              "id": "elementary-56-110",
+              "en": "vehicle",
+              "ko": "n.차량"
+            },
+            {
+              "id": "elementary-56-111",
+              "en": "ethnic",
+              "ko": "adj.민족의"
+            },
+            {
+              "id": "elementary-56-112",
+              "en": "talent",
+              "ko": "n.재주, 재능 있는 사람"
+            },
+            {
+              "id": "elementary-56-113",
+              "en": "heel",
+              "ko": "n.뒤꿈치, 뒤축"
+            },
+            {
+              "id": "elementary-56-114",
+              "en": "continent",
+              "ko": "n.대륙"
+            },
+            {
+              "id": "elementary-56-115",
+              "en": "hoop",
+              "ko": "n.둥근 테, (농구의) 링"
+            },
+            {
+              "id": "elementary-56-116",
+              "en": "belly",
+              "ko": "n.배, 복부"
+            },
+            {
+              "id": "elementary-56-117",
+              "en": "merchandise",
+              "ko": "n.상품, 제품"
+            },
+            {
+              "id": "elementary-56-118",
+              "en": "cemetery",
+              "ko": "n.공동묘지"
+            },
+            {
+              "id": "elementary-56-119",
+              "en": "recognize",
+              "ko": "v.알아차리다"
+            },
+            {
+              "id": "elementary-56-120",
+              "en": "contrary",
+              "ko": "adj.반대의; 정반대"
+            },
+            {
+              "id": "elementary-56-121",
+              "en": "measure",
+              "ko": "v.측정하다"
+            },
+            {
+              "id": "elementary-56-122",
+              "en": "charge",
+              "ko": "n.요금"
+            },
+            {
+              "id": "elementary-56-123",
+              "en": "Buddhist",
+              "ko": "n.불교도, 불교신자"
+            },
+            {
+              "id": "elementary-56-124",
+              "en": "deceive",
+              "ko": "v.속이다"
+            },
+            {
+              "id": "elementary-56-125",
+              "en": "obey",
+              "ko": "v.복종하다"
+            },
+            {
+              "id": "elementary-56-126",
+              "en": "destruction",
+              "ko": "n.파괴"
+            },
+            {
+              "id": "elementary-56-127",
+              "en": "guard",
+              "ko": "v.지키다; 경비원"
+            },
+            {
+              "id": "elementary-56-128",
+              "en": "according to",
+              "ko": "perp.∼에 따라, ∼에 의하면"
+            },
+            {
+              "id": "elementary-56-129",
+              "en": "wander",
+              "ko": "v.헤매다, 떠돌아 다니다"
+            },
+            {
+              "id": "elementary-56-130",
+              "en": "ruler",
+              "ko": "n.1. 지배자 2. 자"
+            },
+            {
+              "id": "elementary-56-131",
+              "en": "dig",
+              "ko": "v.파다"
+            },
+            {
+              "id": "elementary-56-132",
+              "en": "caution",
+              "ko": "n.조심, 경고"
+            },
+            {
+              "id": "elementary-56-133",
+              "en": "source",
+              "ko": "n.근원, 원천"
+            },
+            {
+              "id": "elementary-56-134",
+              "en": "amount",
+              "ko": "n.양, 총액"
+            },
+            {
+              "id": "elementary-56-135",
+              "en": "classic",
+              "ko": "adj.고전적인"
+            },
+            {
+              "id": "elementary-56-136",
+              "en": "string",
+              "ko": "n.끈, 실"
+            },
+            {
+              "id": "elementary-56-137",
+              "en": "murder",
+              "ko": "n.살인; 살해하다"
+            },
+            {
+              "id": "elementary-56-138",
+              "en": "demon",
+              "ko": "n.악마, 귀신"
+            },
+            {
+              "id": "elementary-56-139",
+              "en": "beast",
+              "ko": "n.짐승"
+            },
+            {
+              "id": "elementary-56-140",
+              "en": "holy",
+              "ko": "adj.신성한, 성스러운"
+            },
+            {
+              "id": "elementary-56-141",
+              "en": "canyon",
+              "ko": "n.깊은 협곡, 골짜기"
+            },
+            {
+              "id": "elementary-56-142",
+              "en": "buddy",
+              "ko": "n.친구, 여보게"
+            },
+            {
+              "id": "elementary-56-143",
+              "en": "aboard",
+              "ko": "adv.(배, 비행기, 기차 등에) 타고, 탑승하여"
+            },
+            {
+              "id": "elementary-56-144",
+              "en": "sled",
+              "ko": "n.썰매"
+            }
+          ]
+        },
+        {
+          "id": "03",
+          "title": "DAY 03",
+          "words": [
+            {
+              "id": "elementary-56-145",
+              "en": "indoor",
+              "ko": "adj.실내의"
+            },
+            {
+              "id": "elementary-56-146",
+              "en": "clap",
+              "ko": "v.손뼉을 치다"
+            },
+            {
+              "id": "elementary-56-147",
+              "en": "bud",
+              "ko": "n.(식물의) 싹"
+            },
+            {
+              "id": "elementary-56-148",
+              "en": "desire",
+              "ko": "v.바라다; 바램"
+            },
+            {
+              "id": "elementary-56-149",
+              "en": "permanent",
+              "ko": "adj.영구적인, 불변의"
+            },
+            {
+              "id": "elementary-56-150",
+              "en": "change",
+              "ko": "v.1. 변하다, 바꾸다 2. 잔돈"
+            },
+            {
+              "id": "elementary-56-151",
+              "en": "jealous",
+              "ko": "adj.질투심 많은, 시기하는"
+            },
+            {
+              "id": "elementary-56-152",
+              "en": "earn",
+              "ko": "v.(돈을) 벌다"
+            },
+            {
+              "id": "elementary-56-153",
+              "en": "temperature",
+              "ko": "n.온도"
+            },
+            {
+              "id": "elementary-56-154",
+              "en": "accept",
+              "ko": "v.받아들이다"
+            },
+            {
+              "id": "elementary-56-155",
+              "en": "task",
+              "ko": "n.일, 임무"
+            },
+            {
+              "id": "elementary-56-156",
+              "en": "flat",
+              "ko": "adj.평평한, 납작한"
+            },
+            {
+              "id": "elementary-56-157",
+              "en": "conduct",
+              "ko": "v.1. 행동하다 2. 지도하다"
+            },
+            {
+              "id": "elementary-56-158",
+              "en": "persuade",
+              "ko": "v.설득하다"
+            },
+            {
+              "id": "elementary-56-159",
+              "en": "volunteer",
+              "ko": "n.자원봉사자"
+            },
+            {
+              "id": "elementary-56-160",
+              "en": "frequent",
+              "ko": "adj.자주 일어나는, 빈번한"
+            },
+            {
+              "id": "elementary-56-161",
+              "en": "textbook",
+              "ko": "n.교과서"
+            },
+            {
+              "id": "elementary-56-162",
+              "en": "handle",
+              "ko": "n.1. 손잡이, 핸들 2. 다루다, 처리하다"
+            },
+            {
+              "id": "elementary-56-163",
+              "en": "sour",
+              "ko": "adj.신맛이 나는"
+            },
+            {
+              "id": "elementary-56-164",
+              "en": "mostly",
+              "ko": "adv.대부분"
+            },
+            {
+              "id": "elementary-56-165",
+              "en": "scene",
+              "ko": "n.장면"
+            },
+            {
+              "id": "elementary-56-166",
+              "en": "graduation",
+              "ko": "n.졸업"
+            },
+            {
+              "id": "elementary-56-167",
+              "en": "attorney",
+              "ko": "n.변호사"
+            },
+            {
+              "id": "elementary-56-168",
+              "en": "fellow",
+              "ko": "n.친구"
+            },
+            {
+              "id": "elementary-56-169",
+              "en": "locate",
+              "ko": "v.~에 위치시키다, 위치를 찾아내다"
+            },
+            {
+              "id": "elementary-56-170",
+              "en": "journey",
+              "ko": "n.여행"
+            },
+            {
+              "id": "elementary-56-171",
+              "en": "peninsula",
+              "ko": "n.반도"
+            },
+            {
+              "id": "elementary-56-172",
+              "en": "view",
+              "ko": "n.경치"
+            },
+            {
+              "id": "elementary-56-173",
+              "en": "roll",
+              "ko": "v.회전하다"
+            },
+            {
+              "id": "elementary-56-174",
+              "en": "adore",
+              "ko": "v.숭배하다, 동경하다"
+            },
+            {
+              "id": "elementary-56-175",
+              "en": "trend",
+              "ko": "n.유행"
+            },
+            {
+              "id": "elementary-56-176",
+              "en": "opportunity",
+              "ko": "n.기회"
+            },
+            {
+              "id": "elementary-56-177",
+              "en": "few",
+              "ko": "adj.거의 없는, 소수의"
+            },
+            {
+              "id": "elementary-56-178",
+              "en": "evil",
+              "ko": "adj.사악한"
+            },
+            {
+              "id": "elementary-56-179",
+              "en": "bottom",
+              "ko": "n.밑바닥"
+            },
+            {
+              "id": "elementary-56-180",
+              "en": "fit",
+              "ko": "v.(치수, 타입 등이) 들어맞다"
+            },
+            {
+              "id": "elementary-56-181",
+              "en": "allow",
+              "ko": "v.허락하다"
+            },
+            {
+              "id": "elementary-56-182",
+              "en": "invade",
+              "ko": "v.침략하다, 침입하다"
+            },
+            {
+              "id": "elementary-56-183",
+              "en": "atmosphere",
+              "ko": "n.분위기"
+            },
+            {
+              "id": "elementary-56-184",
+              "en": "voyage",
+              "ko": "n.항해, 여행"
+            },
+            {
+              "id": "elementary-56-185",
+              "en": "apron",
+              "ko": "n.앞치마"
+            },
+            {
+              "id": "elementary-56-186",
+              "en": "appeal",
+              "ko": "v.간청하다"
+            },
+            {
+              "id": "elementary-56-187",
+              "en": "starfish",
+              "ko": "n.불가사리"
+            },
+            {
+              "id": "elementary-56-188",
+              "en": "severe",
+              "ko": "adj.엄격한"
+            },
+            {
+              "id": "elementary-56-189",
+              "en": "industry",
+              "ko": "n.산업"
+            },
+            {
+              "id": "elementary-56-190",
+              "en": "punish",
+              "ko": "v.벌을 주다"
+            },
+            {
+              "id": "elementary-56-191",
+              "en": "original",
+              "ko": "adj.최초의, 본래의"
+            },
+            {
+              "id": "elementary-56-192",
+              "en": "appear",
+              "ko": "v.1. 나타나다 2. ~처럼 보이다"
+            },
+            {
+              "id": "elementary-56-193",
+              "en": "achieve",
+              "ko": "v.성취하다"
+            },
+            {
+              "id": "elementary-56-194",
+              "en": "destination",
+              "ko": "n.목적지, 목표"
+            },
+            {
+              "id": "elementary-56-195",
+              "en": "pub",
+              "ko": "n.술집"
+            },
+            {
+              "id": "elementary-56-196",
+              "en": "concerned",
+              "ko": "adj.걱정스러운, 염려하는"
+            },
+            {
+              "id": "elementary-56-197",
+              "en": "desert",
+              "ko": "n.1. 사막 2. (도와주지 않고) 버리다"
+            },
+            {
+              "id": "elementary-56-198",
+              "en": "satellite",
+              "ko": "n.위성, 인공위성"
+            },
+            {
+              "id": "elementary-56-199",
+              "en": "aid",
+              "ko": "v.돕다; 도움"
+            },
+            {
+              "id": "elementary-56-200",
+              "en": "tidy",
+              "ko": "adj.단정한, 깔끔한"
+            },
+            {
+              "id": "elementary-56-201",
+              "en": "cottage",
+              "ko": "n.오두막"
+            },
+            {
+              "id": "elementary-56-202",
+              "en": "burden",
+              "ko": "n.무거운 짐, 부담"
+            },
+            {
+              "id": "elementary-56-203",
+              "en": "thermometer",
+              "ko": "n.온도계"
+            },
+            {
+              "id": "elementary-56-204",
+              "en": "devil",
+              "ko": "n.악마"
+            },
+            {
+              "id": "elementary-56-205",
+              "en": "protein",
+              "ko": "n.단백질"
+            },
+            {
+              "id": "elementary-56-206",
+              "en": "disgust",
+              "ko": "n.역겨움, 혐오감"
+            },
+            {
+              "id": "elementary-56-207",
+              "en": "eraser",
+              "ko": "n.지우개"
+            },
+            {
+              "id": "elementary-56-208",
+              "en": "slope",
+              "ko": "n.경사면, 비탈"
+            },
+            {
+              "id": "elementary-56-209",
+              "en": "bump",
+              "ko": "v.부딪히다"
+            },
+            {
+              "id": "elementary-56-210",
+              "en": "among",
+              "ko": "pref.~의 사이에"
+            },
+            {
+              "id": "elementary-56-211",
+              "en": "row",
+              "ko": "n.열, 줄"
+            },
+            {
+              "id": "elementary-56-212",
+              "en": "disease",
+              "ko": "n.병, 질병"
+            },
+            {
+              "id": "elementary-56-213",
+              "en": "content",
+              "ko": "n.1. 내용물 2. 만족한"
+            },
+            {
+              "id": "elementary-56-214",
+              "en": "patient",
+              "ko": "adj.1. 인내심이 강한 2. 환자"
+            },
+            {
+              "id": "elementary-56-215",
+              "en": "howl",
+              "ko": "v.울부짖다"
+            }
+          ]
+        },
+        {
+          "id": "04",
+          "title": "DAY 04",
+          "words": [
+            {
+              "id": "elementary-56-216",
+              "en": "global",
+              "ko": "adj.지구의, 세계적인"
+            },
+            {
+              "id": "elementary-56-217",
+              "en": "pardon",
+              "ko": "Intj.뭐라고요? (다시 말해달라는 뜻으로 쓰는 말)"
+            },
+            {
+              "id": "elementary-56-218",
+              "en": "spoil",
+              "ko": "v.망치다"
+            },
+            {
+              "id": "elementary-56-219",
+              "en": "dare",
+              "ko": "v.감히 ~하다"
+            },
+            {
+              "id": "elementary-56-220",
+              "en": "tradition",
+              "ko": "n.전통"
+            },
+            {
+              "id": "elementary-56-221",
+              "en": "discover",
+              "ko": "v.발견하다"
+            },
+            {
+              "id": "elementary-56-222",
+              "en": "port",
+              "ko": "n.항구"
+            },
+            {
+              "id": "elementary-56-223",
+              "en": "connect",
+              "ko": "v.연결하다, 연결되다"
+            },
+            {
+              "id": "elementary-56-224",
+              "en": "meadow",
+              "ko": "n.목초지, 초원"
+            },
+            {
+              "id": "elementary-56-225",
+              "en": "add",
+              "ko": "v.더하다, 추가하다"
+            },
+            {
+              "id": "elementary-56-226",
+              "en": "scream",
+              "ko": "v.소리치다, 비명을 지르다"
+            },
+            {
+              "id": "elementary-56-227",
+              "en": "dump",
+              "ko": "v.(쓰레기 따위를) 내버리다"
+            },
+            {
+              "id": "elementary-56-228",
+              "en": "suspicious",
+              "ko": "adj.의심스러운"
+            },
+            {
+              "id": "elementary-56-229",
+              "en": "rent",
+              "ko": "v.(집, 차, 땅 등을) 빌리다, 빌려주다"
+            },
+            {
+              "id": "elementary-56-230",
+              "en": "wrap",
+              "ko": "v.싸다, 포장하다"
+            },
+            {
+              "id": "elementary-56-231",
+              "en": "surrender",
+              "ko": "v.항복하다"
+            },
+            {
+              "id": "elementary-56-232",
+              "en": "greed",
+              "ko": "n.욕심, 탐욕"
+            },
+            {
+              "id": "elementary-56-233",
+              "en": "aware",
+              "ko": "adj.~을 알고 있는"
+            },
+            {
+              "id": "elementary-56-234",
+              "en": "burst",
+              "ko": "v.폭발하다, 터지다"
+            },
+            {
+              "id": "elementary-56-235",
+              "en": "vote",
+              "ko": "v.투표하다; 투표"
+            },
+            {
+              "id": "elementary-56-236",
+              "en": "education",
+              "ko": "n.교육"
+            },
+            {
+              "id": "elementary-56-237",
+              "en": "freezing",
+              "ko": "adj.몹시 추운"
+            },
+            {
+              "id": "elementary-56-238",
+              "en": "majority",
+              "ko": "n.대부분"
+            },
+            {
+              "id": "elementary-56-239",
+              "en": "value",
+              "ko": "n.가치"
+            },
+            {
+              "id": "elementary-56-240",
+              "en": "prove",
+              "ko": "v.입증하다"
+            },
+            {
+              "id": "elementary-56-241",
+              "en": "outline",
+              "ko": "n.윤곽"
+            },
+            {
+              "id": "elementary-56-242",
+              "en": "election",
+              "ko": "n.선거"
+            },
+            {
+              "id": "elementary-56-243",
+              "en": "exactly",
+              "ko": "adv.정확하게"
+            },
+            {
+              "id": "elementary-56-244",
+              "en": "reap",
+              "ko": "v.수확하다"
+            },
+            {
+              "id": "elementary-56-245",
+              "en": "female",
+              "ko": "n.여성, 암컷; 여성의"
+            },
+            {
+              "id": "elementary-56-246",
+              "en": "swear",
+              "ko": "v.맹세하다"
+            },
+            {
+              "id": "elementary-56-247",
+              "en": "raft",
+              "ko": "n.뗏목, 고무보트"
+            },
+            {
+              "id": "elementary-56-248",
+              "en": "drought",
+              "ko": "n.가뭄"
+            },
+            {
+              "id": "elementary-56-249",
+              "en": "exit",
+              "ko": "n.출구"
+            },
+            {
+              "id": "elementary-56-250",
+              "en": "copper",
+              "ko": "n.1. 구리 2. 동전"
+            },
+            {
+              "id": "elementary-56-251",
+              "en": "increase",
+              "ko": "n.증가하다; 증가"
+            },
+            {
+              "id": "elementary-56-252",
+              "en": "dull",
+              "ko": "adj.따분한, 재미없는"
+            },
+            {
+              "id": "elementary-56-253",
+              "en": "scar",
+              "ko": "n.상처, 흉터"
+            },
+            {
+              "id": "elementary-56-254",
+              "en": "sweep",
+              "ko": "v.쓸다, 청소하다"
+            },
+            {
+              "id": "elementary-56-255",
+              "en": "hook",
+              "ko": "n.갈고리"
+            },
+            {
+              "id": "elementary-56-256",
+              "en": "huge",
+              "ko": "adj.거대한"
+            },
+            {
+              "id": "elementary-56-257",
+              "en": "contact",
+              "ko": "n.접촉, 연락"
+            },
+            {
+              "id": "elementary-56-258",
+              "en": "devote",
+              "ko": "v.헌신하다"
+            },
+            {
+              "id": "elementary-56-259",
+              "en": "knowledge",
+              "ko": "n.지식"
+            },
+            {
+              "id": "elementary-56-260",
+              "en": "curriculum",
+              "ko": "n.교과과정"
+            },
+            {
+              "id": "elementary-56-261",
+              "en": "crop",
+              "ko": "n.농작물"
+            },
+            {
+              "id": "elementary-56-262",
+              "en": "soak",
+              "ko": "v.담그다, 흠뻑 젖다"
+            },
+            {
+              "id": "elementary-56-263",
+              "en": "detach",
+              "ko": "v.떼어내다"
+            },
+            {
+              "id": "elementary-56-264",
+              "en": "myth",
+              "ko": "n.신화"
+            },
+            {
+              "id": "elementary-56-265",
+              "en": "obstacle",
+              "ko": "n.방해, 장애물"
+            },
+            {
+              "id": "elementary-56-266",
+              "en": "board",
+              "ko": "n.1. 판자 2. (차?배?비행기 등을) 타다"
+            },
+            {
+              "id": "elementary-56-267",
+              "en": "insect",
+              "ko": "n.곤충"
+            },
+            {
+              "id": "elementary-56-268",
+              "en": "gain",
+              "ko": "v.얻다, 획득하다"
+            },
+            {
+              "id": "elementary-56-269",
+              "en": "district",
+              "ko": "n.구역, 지역"
+            },
+            {
+              "id": "elementary-56-270",
+              "en": "flaw",
+              "ko": "n.흠, 결점"
+            },
+            {
+              "id": "elementary-56-271",
+              "en": "footprint",
+              "ko": "n.발자국"
+            },
+            {
+              "id": "elementary-56-272",
+              "en": "bomb",
+              "ko": "n.폭탄"
+            },
+            {
+              "id": "elementary-56-273",
+              "en": "limit",
+              "ko": "n.한계; 한정하다"
+            },
+            {
+              "id": "elementary-56-274",
+              "en": "combination",
+              "ko": "n.결합, 조합"
+            },
+            {
+              "id": "elementary-56-275",
+              "en": "annoy",
+              "ko": "v.괴롭히다, 성가시게 굴다"
+            },
+            {
+              "id": "elementary-56-276",
+              "en": "split",
+              "ko": "v.쪼개다, 나누다"
+            },
+            {
+              "id": "elementary-56-277",
+              "en": "glue",
+              "ko": "n.접착제, 풀"
+            },
+            {
+              "id": "elementary-56-278",
+              "en": "liberal",
+              "ko": "adj.자유주의의"
+            },
+            {
+              "id": "elementary-56-279",
+              "en": "belong",
+              "ko": "v.～에 속하다"
+            },
+            {
+              "id": "elementary-56-280",
+              "en": "terrific",
+              "ko": "adj.굉장한, 무시무시한"
+            },
+            {
+              "id": "elementary-56-281",
+              "en": "comet",
+              "ko": "n.혜성"
+            },
+            {
+              "id": "elementary-56-282",
+              "en": "examination",
+              "ko": "n.시험(= exam)"
+            },
+            {
+              "id": "elementary-56-283",
+              "en": "domestic",
+              "ko": "adj.국내의, 집안의"
+            },
+            {
+              "id": "elementary-56-284",
+              "en": "barley",
+              "ko": "n.보리"
+            },
+            {
+              "id": "elementary-56-285",
+              "en": "pot",
+              "ko": "n.병, 통, 단지"
+            },
+            {
+              "id": "elementary-56-286",
+              "en": "tune",
+              "ko": "n.곡조, 멜로디"
+            }
+          ]
+        },
+        {
+          "id": "05",
+          "title": "DAY 05",
+          "words": [
+            {
+              "id": "elementary-56-287",
+              "en": "fascinate",
+              "ko": "v.매혹하다, 넋을 빼앗다"
+            },
+            {
+              "id": "elementary-56-288",
+              "en": "frost",
+              "ko": "n.서리, 성에"
+            },
+            {
+              "id": "elementary-56-289",
+              "en": "suppose",
+              "ko": "v.추측하다, 생각하다"
+            },
+            {
+              "id": "elementary-56-290",
+              "en": "grammar",
+              "ko": "n.문법"
+            },
+            {
+              "id": "elementary-56-291",
+              "en": "edge",
+              "ko": "n.모서리, 끝"
+            },
+            {
+              "id": "elementary-56-292",
+              "en": "violence",
+              "ko": "n.폭력, 폭행"
+            },
+            {
+              "id": "elementary-56-293",
+              "en": "drift",
+              "ko": "v.떠가다"
+            },
+            {
+              "id": "elementary-56-294",
+              "en": "jail",
+              "ko": "n.교도소"
+            },
+            {
+              "id": "elementary-56-295",
+              "en": "minor",
+              "ko": "adj.중요치 않은, 작은"
+            },
+            {
+              "id": "elementary-56-296",
+              "en": "pity",
+              "ko": "n.불쌍히 여김"
+            },
+            {
+              "id": "elementary-56-297",
+              "en": "robbery",
+              "ko": "n.강도질, 강탈"
+            },
+            {
+              "id": "elementary-56-298",
+              "en": "device",
+              "ko": "n.장치"
+            },
+            {
+              "id": "elementary-56-299",
+              "en": "territory",
+              "ko": "n.영토, 지역"
+            },
+            {
+              "id": "elementary-56-300",
+              "en": "coward",
+              "ko": "n.겁쟁이"
+            },
+            {
+              "id": "elementary-56-301",
+              "en": "germ",
+              "ko": "n.세균"
+            },
+            {
+              "id": "elementary-56-302",
+              "en": "gravity",
+              "ko": "n.중력, 인력"
+            },
+            {
+              "id": "elementary-56-303",
+              "en": "job",
+              "ko": "n.직업, 일"
+            },
+            {
+              "id": "elementary-56-304",
+              "en": "join",
+              "ko": "v.참여하다"
+            },
+            {
+              "id": "elementary-56-305",
+              "en": "frightful",
+              "ko": "adj.무서운"
+            },
+            {
+              "id": "elementary-56-306",
+              "en": "politician",
+              "ko": "n.정치가"
+            },
+            {
+              "id": "elementary-56-307",
+              "en": "university",
+              "ko": "n.대학교"
+            },
+            {
+              "id": "elementary-56-308",
+              "en": "acid",
+              "ko": "n.신, 신맛의"
+            },
+            {
+              "id": "elementary-56-309",
+              "en": "genius",
+              "ko": "n.천재, 천재적 재능"
+            },
+            {
+              "id": "elementary-56-310",
+              "en": "oval",
+              "ko": "adj.타원형의"
+            },
+            {
+              "id": "elementary-56-311",
+              "en": "feature",
+              "ko": "n.얼굴의 생김새, 용모"
+            },
+            {
+              "id": "elementary-56-312",
+              "en": "destroy",
+              "ko": "v.파괴하다"
+            },
+            {
+              "id": "elementary-56-313",
+              "en": "tear",
+              "ko": "n.눈물"
+            },
+            {
+              "id": "elementary-56-314",
+              "en": "conceited",
+              "ko": "adj.자부심이 강한, 자만하는"
+            },
+            {
+              "id": "elementary-56-315",
+              "en": "crosswalk",
+              "ko": "n.횡단보도"
+            },
+            {
+              "id": "elementary-56-316",
+              "en": "survive",
+              "ko": "v.생존하다, 살아남다"
+            },
+            {
+              "id": "elementary-56-317",
+              "en": "ceiling",
+              "ko": "n.천장"
+            },
+            {
+              "id": "elementary-56-318",
+              "en": "mild",
+              "ko": "adj.부드러운, 온화한"
+            },
+            {
+              "id": "elementary-56-319",
+              "en": "circumstance",
+              "ko": "n.환경"
+            },
+            {
+              "id": "elementary-56-320",
+              "en": "trap",
+              "ko": "n.덫, 함정"
+            },
+            {
+              "id": "elementary-56-321",
+              "en": "palm",
+              "ko": "n.손바닥"
+            },
+            {
+              "id": "elementary-56-322",
+              "en": "neat",
+              "ko": "adj.산뜻한, 깔끔한"
+            },
+            {
+              "id": "elementary-56-323",
+              "en": "downtown",
+              "ko": "n.중심가, 도심지, 상가"
+            },
+            {
+              "id": "elementary-56-324",
+              "en": "tend",
+              "ko": "v.~하는 경향이 있다"
+            },
+            {
+              "id": "elementary-56-325",
+              "en": "cannon",
+              "ko": "n.대포"
+            },
+            {
+              "id": "elementary-56-326",
+              "en": "mean",
+              "ko": "v.의미하다"
+            },
+            {
+              "id": "elementary-56-327",
+              "en": "typical",
+              "ko": "adj.전형적인, 대표하는"
+            },
+            {
+              "id": "elementary-56-328",
+              "en": "effort",
+              "ko": "n.노력"
+            },
+            {
+              "id": "elementary-56-329",
+              "en": "general",
+              "ko": "adj.일반적인"
+            },
+            {
+              "id": "elementary-56-330",
+              "en": "drip",
+              "ko": "v.(액체가) 뚝뚝 떨어지다"
+            },
+            {
+              "id": "elementary-56-331",
+              "en": "tickle",
+              "ko": "v.간지럽게 하다"
+            },
+            {
+              "id": "elementary-56-332",
+              "en": "hire",
+              "ko": "v.고용하다"
+            },
+            {
+              "id": "elementary-56-333",
+              "en": "elder",
+              "ko": "adj.손위의, 나이가 더 많은"
+            },
+            {
+              "id": "elementary-56-334",
+              "en": "settle",
+              "ko": "v.1. 정착하다 2. 해결하다"
+            },
+            {
+              "id": "elementary-56-335",
+              "en": "decorate",
+              "ko": "v.장식하다"
+            },
+            {
+              "id": "elementary-56-336",
+              "en": "immediate",
+              "ko": "adj.즉시의, 당장의"
+            },
+            {
+              "id": "elementary-56-337",
+              "en": "soil",
+              "ko": "n.흙, 땅"
+            },
+            {
+              "id": "elementary-56-338",
+              "en": "guilty",
+              "ko": "adj.유죄의, 죄책감이 드는"
+            },
+            {
+              "id": "elementary-56-339",
+              "en": "equal",
+              "ko": "adj.같은, 동등한"
+            },
+            {
+              "id": "elementary-56-340",
+              "en": "lunar",
+              "ko": "adj.달의, 음력의"
+            },
+            {
+              "id": "elementary-56-341",
+              "en": "sprain",
+              "ko": "v.(손목?발목 등을) 삐다"
+            },
+            {
+              "id": "elementary-56-342",
+              "en": "impossible",
+              "ko": "adj.불가능한"
+            },
+            {
+              "id": "elementary-56-343",
+              "en": "slight",
+              "ko": "adj.약간의, 경미한"
+            },
+            {
+              "id": "elementary-56-344",
+              "en": "ignore",
+              "ko": "v.무시하다"
+            },
+            {
+              "id": "elementary-56-345",
+              "en": "fuel",
+              "ko": "n.연료"
+            },
+            {
+              "id": "elementary-56-346",
+              "en": "instruct",
+              "ko": "v.가르치다, 교육하다"
+            },
+            {
+              "id": "elementary-56-347",
+              "en": "contain",
+              "ko": "v.(속에) 담고 있다"
+            },
+            {
+              "id": "elementary-56-348",
+              "en": "wrinkle",
+              "ko": "n.주름"
+            },
+            {
+              "id": "elementary-56-349",
+              "en": "medical",
+              "ko": "adj.의학의"
+            },
+            {
+              "id": "elementary-56-350",
+              "en": "flame",
+              "ko": "n.불꽃, 화염"
+            },
+            {
+              "id": "elementary-56-351",
+              "en": "fairy",
+              "ko": "n.요정"
+            },
+            {
+              "id": "elementary-56-352",
+              "en": "ashamed",
+              "ko": "adj.창피한, 부끄러운"
+            },
+            {
+              "id": "elementary-56-353",
+              "en": "deaf",
+              "ko": "adj.귀가 먹은, 청각 장애가 있는"
+            },
+            {
+              "id": "elementary-56-354",
+              "en": "lend",
+              "ko": "v.빌려주다"
+            },
+            {
+              "id": "elementary-56-355",
+              "en": "cease",
+              "ko": "v.중지하다"
+            },
+            {
+              "id": "elementary-56-356",
+              "en": "necessary",
+              "ko": "adj.필요한"
+            },
+            {
+              "id": "elementary-56-357",
+              "en": "core",
+              "ko": "n.핵심, 중심"
+            }
+          ]
+        },
+        {
+          "id": "06",
+          "title": "DAY 06",
+          "words": [
+            {
+              "id": "elementary-56-358",
+              "en": "oppose",
+              "ko": "v.반대하다"
+            },
+            {
+              "id": "elementary-56-359",
+              "en": "ax",
+              "ko": "n.도끼"
+            },
+            {
+              "id": "elementary-56-360",
+              "en": "physician",
+              "ko": "n.의사"
+            },
+            {
+              "id": "elementary-56-361",
+              "en": "fin",
+              "ko": "n.지느러미"
+            },
+            {
+              "id": "elementary-56-362",
+              "en": "jellyfish",
+              "ko": "n.해파리"
+            },
+            {
+              "id": "elementary-56-363",
+              "en": "share",
+              "ko": "n.몫; 나눠 갖다"
+            },
+            {
+              "id": "elementary-56-364",
+              "en": "bravery",
+              "ko": "n.용기"
+            },
+            {
+              "id": "elementary-56-365",
+              "en": "negative",
+              "ko": "adj.부정적인"
+            },
+            {
+              "id": "elementary-56-366",
+              "en": "emerge",
+              "ko": "v.(물속?어둠 속 등에서) 나오다"
+            },
+            {
+              "id": "elementary-56-367",
+              "en": "blossom",
+              "ko": "n.꽃; 꽃을 피우다"
+            },
+            {
+              "id": "elementary-56-368",
+              "en": "escalate",
+              "ko": "v.증가하다, 오르다"
+            },
+            {
+              "id": "elementary-56-369",
+              "en": "conflict",
+              "ko": "n.싸움, 대립; 싸우다"
+            },
+            {
+              "id": "elementary-56-370",
+              "en": "actually",
+              "ko": "adv.실제로, 사실은"
+            },
+            {
+              "id": "elementary-56-371",
+              "en": "arrow",
+              "ko": "n.화살"
+            },
+            {
+              "id": "elementary-56-372",
+              "en": "breakdown",
+              "ko": "n.고장, 파손"
+            },
+            {
+              "id": "elementary-56-373",
+              "en": "pulse",
+              "ko": "n.맥박, 진동"
+            },
+            {
+              "id": "elementary-56-374",
+              "en": "commercial",
+              "ko": "adj.상업의"
+            },
+            {
+              "id": "elementary-56-375",
+              "en": "avenge",
+              "ko": "v.복수하다"
+            },
+            {
+              "id": "elementary-56-376",
+              "en": "familiar",
+              "ko": "adj.친근한"
+            },
+            {
+              "id": "elementary-56-377",
+              "en": "public",
+              "ko": "n.대중; 일반인의"
+            },
+            {
+              "id": "elementary-56-378",
+              "en": "anniversary",
+              "ko": "n.기념일"
+            },
+            {
+              "id": "elementary-56-379",
+              "en": "dive",
+              "ko": "v.잠수하다"
+            },
+            {
+              "id": "elementary-56-380",
+              "en": "block",
+              "ko": "v.1. 막다, 봉쇄하다, 2. 건물 한 덩어리(한 구획, 블락)"
+            },
+            {
+              "id": "elementary-56-381",
+              "en": "assume",
+              "ko": "v.추정하다"
+            },
+            {
+              "id": "elementary-56-382",
+              "en": "extent",
+              "ko": "n.범위, 넓이"
+            },
+            {
+              "id": "elementary-56-383",
+              "en": "diverse",
+              "ko": "adj.다양한, 가지각색의"
+            },
+            {
+              "id": "elementary-56-384",
+              "en": "mission",
+              "ko": "n.임무, 직무"
+            },
+            {
+              "id": "elementary-56-385",
+              "en": "leak",
+              "ko": "v.(기체, 액체 등이) 새다; 누출"
+            },
+            {
+              "id": "elementary-56-386",
+              "en": "emergency",
+              "ko": "n.비상사태"
+            },
+            {
+              "id": "elementary-56-387",
+              "en": "depend",
+              "ko": "v.의존하다"
+            },
+            {
+              "id": "elementary-56-388",
+              "en": "diameter",
+              "ko": "n.지름"
+            },
+            {
+              "id": "elementary-56-389",
+              "en": "male",
+              "ko": "n.남자, 수컷; 남자의"
+            },
+            {
+              "id": "elementary-56-390",
+              "en": "defense",
+              "ko": "n.방어, 수비"
+            },
+            {
+              "id": "elementary-56-391",
+              "en": "construct",
+              "ko": "v.건설하다"
+            },
+            {
+              "id": "elementary-56-392",
+              "en": "nervous",
+              "ko": "adj.불안해하는"
+            },
+            {
+              "id": "elementary-56-393",
+              "en": "critical",
+              "ko": "adj.비판적인"
+            },
+            {
+              "id": "elementary-56-394",
+              "en": "fume",
+              "ko": "n.연기; 연기나다"
+            },
+            {
+              "id": "elementary-56-395",
+              "en": "offend",
+              "ko": "v.화나게 하다"
+            },
+            {
+              "id": "elementary-56-396",
+              "en": "prosper",
+              "ko": "v.번영하다"
+            },
+            {
+              "id": "elementary-56-397",
+              "en": "propose",
+              "ko": "v.제안하다, 청혼하다"
+            },
+            {
+              "id": "elementary-56-398",
+              "en": "divide",
+              "ko": "v.나누다, 쪼개다"
+            },
+            {
+              "id": "elementary-56-399",
+              "en": "adult",
+              "ko": "n.성인"
+            },
+            {
+              "id": "elementary-56-400",
+              "en": "sigh",
+              "ko": "v.한숨 쉬다; 한숨"
+            },
+            {
+              "id": "elementary-56-401",
+              "en": "overcome",
+              "ko": "v.극복하다"
+            },
+            {
+              "id": "elementary-56-402",
+              "en": "pour",
+              "ko": "v.따르다, 붓다"
+            },
+            {
+              "id": "elementary-56-403",
+              "en": "tomb",
+              "ko": "n.묘지"
+            },
+            {
+              "id": "elementary-56-404",
+              "en": "fasten",
+              "ko": "v.묶다, (안전 띠 등을)채우다"
+            },
+            {
+              "id": "elementary-56-405",
+              "en": "doubt",
+              "ko": "n.의심; 의심하다"
+            },
+            {
+              "id": "elementary-56-406",
+              "en": "ray",
+              "ko": "n.광선, 빛"
+            },
+            {
+              "id": "elementary-56-407",
+              "en": "direction",
+              "ko": "n.방향"
+            },
+            {
+              "id": "elementary-56-408",
+              "en": "oyster",
+              "ko": "n.굴"
+            },
+            {
+              "id": "elementary-56-409",
+              "en": "liberty",
+              "ko": "n.자유"
+            },
+            {
+              "id": "elementary-56-410",
+              "en": "uptown",
+              "ko": "n.도시의 주택가"
+            },
+            {
+              "id": "elementary-56-411",
+              "en": "mirror",
+              "ko": "n.거울"
+            },
+            {
+              "id": "elementary-56-412",
+              "en": "fan",
+              "ko": "n.1. (가수, 영화 등의) 팬 2. 부채, 선풍기"
+            },
+            {
+              "id": "elementary-56-413",
+              "en": "bay",
+              "ko": "n.(작은) 만(바다가 육지 속으로 파고들어 와 있는 곳)"
+            },
+            {
+              "id": "elementary-56-414",
+              "en": "major",
+              "ko": "adj.주요한"
+            },
+            {
+              "id": "elementary-56-415",
+              "en": "background",
+              "ko": "n.배경"
+            },
+            {
+              "id": "elementary-56-416",
+              "en": "slip",
+              "ko": "v.미끄러지다"
+            },
+            {
+              "id": "elementary-56-417",
+              "en": "search",
+              "ko": "v.찾다, 수색하다"
+            },
+            {
+              "id": "elementary-56-418",
+              "en": "suck",
+              "ko": "v.빨다, 빨아들이다"
+            },
+            {
+              "id": "elementary-56-419",
+              "en": "apart",
+              "ko": "adv.따로, 떨어져서"
+            },
+            {
+              "id": "elementary-56-420",
+              "en": "lie",
+              "ko": "n.1. 거짓말; 거짓말하다 2. 눕다, 누워있다"
+            },
+            {
+              "id": "elementary-56-421",
+              "en": "shovel",
+              "ko": "n.삽"
+            },
+            {
+              "id": "elementary-56-422",
+              "en": "avoid",
+              "ko": "v.피하다"
+            },
+            {
+              "id": "elementary-56-423",
+              "en": "chat",
+              "ko": "v.잡담하다"
+            },
+            {
+              "id": "elementary-56-424",
+              "en": "peak",
+              "ko": "n.꼭대기, 최고점"
+            },
+            {
+              "id": "elementary-56-425",
+              "en": "arrange",
+              "ko": "v.가지런히 배열하다"
+            },
+            {
+              "id": "elementary-56-426",
+              "en": "sink",
+              "ko": "v.가라앉다"
+            },
+            {
+              "id": "elementary-56-427",
+              "en": "feed",
+              "ko": "v.음식을 먹이다"
+            },
+            {
+              "id": "elementary-56-428",
+              "en": "store",
+              "ko": "n.1. 가게 2. 저장하다"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "demo",
       "title": "예시 단어장 (실제 경선식 교재 아님)",
