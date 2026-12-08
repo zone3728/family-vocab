@@ -1,1 +1,18 @@
-{"name":"하루 영단어","short_name":"하루 영단어","lang":"ko","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#101827","theme_color":"#101c32","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
+{
+  "name": "하루 영단어",
+  "short_name": "하루 영단어",
+  "lang": "ko",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101827",
+  "theme_color": "#101c32",
+  "icons": [
+    {
+      "src": "icon.svg?v=2",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
